@@ -1,0 +1,7215 @@
+{
+  "prototype_version": "1.5.1",
+  "engine_versions": {
+    "baseline": "keyword-and-v3",
+    "pilot": "verified-fields-and-associations-v7"
+  },
+  "data_versions": {
+    "catalog_sha256": "79cd09dd2a58d604f033f7c8dc20cd390aef86381ea8dd5c2c3e035582bb3208",
+    "synonyms_sha256": "53afe9ccd09fbce3341b35244cc745bcfaba8f9f86583875d118dbf10bf827d0"
+  },
+  "frozen_version": "bazario-offers-final-v1",
+  "frozen_sha256": "f5bc41da6b69fba5ce1876495e284c10fd0060c6023afcd5d8543a6fb6dd7c7b",
+  "top_k": 20,
+  "threshold": {
+    "incompatible_offers_shown": 0,
+    "audited_offer_checks": 100
+  },
+  "fixed_offer_gate_passed": true,
+  "summary": {
+    "baseline": {
+      "cases": 100,
+      "compatible_cases": 50,
+      "incompatible_cases": 50,
+      "compatible_offers_shown": 16,
+      "incompatible_offers_shown": 0,
+      "field_flags_in_top20": 280,
+      "top20_slots": 985
+    },
+    "pilot": {
+      "cases": 100,
+      "compatible_cases": 50,
+      "incompatible_cases": 50,
+      "compatible_offers_shown": 39,
+      "incompatible_offers_shown": 0,
+      "field_flags_in_top20": 3,
+      "top20_slots": 1609
+    }
+  },
+  "by_field": {
+    "tyre_size": {
+      "baseline": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 1,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 56,
+        "top20_slots": 200
+      },
+      "pilot": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 6,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 0,
+        "top20_slots": 400
+      }
+    },
+    "size": {
+      "baseline": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 3,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 44,
+        "top20_slots": 200
+      },
+      "pilot": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 7,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 3,
+        "top20_slots": 400
+      }
+    },
+    "shoe_size": {
+      "baseline": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 2,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 46,
+        "top20_slots": 200
+      },
+      "pilot": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 9,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 0,
+        "top20_slots": 399
+      }
+    },
+    "article": {
+      "baseline": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 5,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 0,
+        "top20_slots": 5
+      },
+      "pilot": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 10,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 0,
+        "top20_slots": 10
+      }
+    },
+    "compat": {
+      "baseline": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 5,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 134,
+        "top20_slots": 380
+      },
+      "pilot": {
+        "cases": 20,
+        "compatible_cases": 10,
+        "incompatible_cases": 10,
+        "compatible_offers_shown": 7,
+        "incompatible_offers_shown": 0,
+        "field_flags_in_top20": 0,
+        "top20_slots": 400
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "final-001",
+      "query": "oxel winter tyres 235-55/r 18",
+      "sku": "K099835",
+      "field": "tyre_size",
+      "requested": "235/55R18",
+      "known": "235/55R18",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004402",
+          "K004495",
+          "K014868",
+          "K015108",
+          "K015419",
+          "K020354",
+          "K022884",
+          "K024519",
+          "K027598",
+          "K030224",
+          "K033561",
+          "K034069",
+          "K034771",
+          "K041086",
+          "K041376",
+          "K043293",
+          "K061563",
+          "K062630",
+          "K064434",
+          "K066425"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-002",
+      "query": "oxel winter tyres 195-65/r 15",
+      "sku": "K099835",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "235/55R18",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003300",
+          "K006067",
+          "K010328",
+          "K011040",
+          "K011673",
+          "K013001",
+          "K017493",
+          "K018008",
+          "K021940",
+          "K023140",
+          "K023425",
+          "K029908",
+          "K030914",
+          "K035727",
+          "K037307",
+          "K041678",
+          "K045702",
+          "K045803",
+          "K048389",
+          "K049552"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-003",
+      "query": "oxel winter tyres 195/65 R15",
+      "sku": "K013001",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001822",
+          "K003300",
+          "K004491",
+          "K015877",
+          "K018008",
+          "K033894",
+          "K041678",
+          "K045803",
+          "K048389",
+          "K051366",
+          "K057019",
+          "K064314",
+          "K065157",
+          "K071501",
+          "K071785",
+          "K074822",
+          "K006067",
+          "K010328",
+          "K011040",
+          "K011673"
+        ],
+        "field_flags": [
+          {
+            "sku": "K001822",
+            "title": "Oxel winter tires 215/60 R16 NordTrack 205/55 R16 195/65 R15 235/55 R18 OX-271390",
+            "category": "Car parts and accessories",
+            "price": "69.56",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K004491",
+            "title": "Oxel winter tires 215/60 R16 235/55 R18 225/45 R17 195/65 R15",
+            "category": "Car parts and accessories",
+            "price": "28.6",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K015877",
+            "title": "Oxel studded tyres 195/65 R15",
+            "category": "Other",
+            "price": "82.14",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K033894",
+            "title": "Oxel winter tires 195/65 R15 OX-705628",
+            "category": "Other",
+            "price": "47.26",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K057019",
+            "title": "Oxel winter tires 215/60 R16 195/65 R15",
+            "category": "Car parts and accessories",
+            "price": "16.19",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K071785",
+            "title": "Oxel winter tires 195/65 R15 235/55 R18 215/60 R16 205/55 R16",
+            "category": "Other",
+            "price": "112.73",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K003300",
+          "K018008",
+          "K041678",
+          "K045803",
+          "K048389",
+          "K051366",
+          "K064314",
+          "K065157",
+          "K071501",
+          "K074822",
+          "K006067",
+          "K010328",
+          "K011040",
+          "K011673",
+          "K013001",
+          "K017493",
+          "K021940",
+          "K023140",
+          "K023425",
+          "K029908"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-004",
+      "query": "oxel winter tyres 205/55 R16",
+      "sku": "K013001",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001267",
+          "K001822",
+          "K005655",
+          "K005702",
+          "K008301",
+          "K008501",
+          "K012685",
+          "K013656",
+          "K017473",
+          "K028584",
+          "K028757",
+          "K032343",
+          "K036602",
+          "K039804",
+          "K041774",
+          "K044372",
+          "K047493",
+          "K050606",
+          "K052770",
+          "K066783"
+        ],
+        "field_flags": [
+          {
+            "sku": "K001822",
+            "title": "Oxel winter tires 215/60 R16 NordTrack 205/55 R16 195/65 R15 235/55 R18 OX-271390",
+            "category": "Car parts and accessories",
+            "price": "69.56",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005702",
+            "title": "Oxel studded tyres 205/55 R16 IceGrip",
+            "category": "Other",
+            "price": "46.66",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K012685",
+            "title": "Oxel winter tyres 205/55 R16",
+            "category": "Other",
+            "price": "50.38",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K041774",
+            "title": "Oxel winter tires 205/55 R16",
+            "category": "Other",
+            "price": "27.78",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K044372",
+            "title": "Oxel winter tires 205/55 R16 225/45 R17",
+            "category": "Other",
+            "price": "49.0",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K047493",
+            "title": "Oxel studded tyres 205/55 R16",
+            "category": "Other",
+            "price": "139.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K052770",
+            "title": "Oxel winter tyres 205/55 R16 OX-179131",
+            "category": "Other",
+            "price": "35.54",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001267",
+          "K005655",
+          "K008301",
+          "K008501",
+          "K013656",
+          "K017473",
+          "K028584",
+          "K028757",
+          "K032343",
+          "K036602",
+          "K039804",
+          "K050606",
+          "K066783",
+          "K081086",
+          "K082094",
+          "K085779",
+          "K005116",
+          "K006946",
+          "K010256",
+          "K010751"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-005",
+      "query": "rotex winter tyres 215-60/r 16",
+      "sku": "K066731",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "215/60R16",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K001780",
+          "K002196",
+          "K008632",
+          "K010157",
+          "K011412",
+          "K012656",
+          "K014486",
+          "K019209",
+          "K040056",
+          "K050412",
+          "K058812",
+          "K059667",
+          "K063419",
+          "K064655",
+          "K066497",
+          "K066731",
+          "K072720",
+          "K074055",
+          "K079843",
+          "K083978"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-006",
+      "query": "rotex winter tyres 225-45/r 17",
+      "sku": "K066731",
+      "field": "tyre_size",
+      "requested": "225/45R17",
+      "known": "215/60R16",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001994",
+          "K003790",
+          "K006347",
+          "K006599",
+          "K007572",
+          "K017645",
+          "K023716",
+          "K025219",
+          "K025792",
+          "K027839",
+          "K029509",
+          "K032357",
+          "K035039",
+          "K037571",
+          "K038516",
+          "K041488",
+          "K048856",
+          "K054961",
+          "K056302",
+          "K057138"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-007",
+      "query": "garda winter tyres 195/65 R15",
+      "sku": "K089570",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K006381",
+          "K015960",
+          "K021526",
+          "K023855",
+          "K030171",
+          "K036861",
+          "K039691",
+          "K041227",
+          "K049307",
+          "K051682",
+          "K052590",
+          "K055154",
+          "K057928",
+          "K062119",
+          "K068334",
+          "K070181",
+          "K073314",
+          "K078979",
+          "K089570",
+          "K092065"
+        ],
+        "field_flags": [
+          {
+            "sku": "K021526",
+            "title": "Garda studded tyres 195/65 R15",
+            "category": "Other",
+            "price": "69.18",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K030171",
+            "title": "Garda winter tires NordTrack 195/65 R15 215/60 R16 235/55 R18 225/45 R17 GA-528322",
+            "category": "Car parts and accessories",
+            "price": "79.59",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K051682",
+            "title": "Garda winter tires IceGrip 195/65 R15 235/55 R18",
+            "category": "Car parts and accessories",
+            "price": "77.13",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K068334",
+            "title": "Garda winter tires 195/65 R15 Polar GA-659007",
+            "category": "Other",
+            "price": "23.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070181",
+            "title": "Garda winter tyres 205/55 R16 225/45 R17 195/65 R15 235/55 R18",
+            "category": "Car parts and accessories",
+            "price": "166.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078979",
+            "title": "Garda studded tyres 195/65 R15 IceGrip GA-856849",
+            "category": "Other",
+            "price": "152.0",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K006381",
+          "K015960",
+          "K023855",
+          "K036861",
+          "K039691",
+          "K041227",
+          "K049307",
+          "K052590",
+          "K055154",
+          "K057928",
+          "K062119",
+          "K073314",
+          "K089570",
+          "K092065",
+          "K096930",
+          "K002507",
+          "K010440",
+          "K011715",
+          "K014382",
+          "K019824"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-008",
+      "query": "garda winter tyres 205/55 R16",
+      "sku": "K089570",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K015655",
+          "K020119",
+          "K025897",
+          "K031729",
+          "K034629",
+          "K036139",
+          "K042866",
+          "K044165",
+          "K047727",
+          "K057773",
+          "K065516",
+          "K066323",
+          "K070181",
+          "K089781",
+          "K097258",
+          "K009675",
+          "K030171",
+          "K007485",
+          "K008643",
+          "K009589"
+        ],
+        "field_flags": [
+          {
+            "sku": "K025897",
+            "title": "Garda winter tyres 225/45 R17 215/60 R16 235/55 R18 205/55 R16 GA-286021",
+            "category": "Car parts and accessories",
+            "price": "63.66",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K036139",
+            "title": "Garda winter tyres 205/55 R16",
+            "category": "Other",
+            "price": "168.02",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K044165",
+            "title": "Garda winter tires 235/55 R18 205/55 R16 GA-820441",
+            "category": "Car parts and accessories",
+            "price": "49.36",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070181",
+            "title": "Garda winter tyres 205/55 R16 225/45 R17 195/65 R15 235/55 R18",
+            "category": "Car parts and accessories",
+            "price": "166.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009675",
+            "title": "Garda winter tires 235/55 R18 215/60 R16 GA-162077",
+            "category": "Car parts and accessories",
+            "price": "133.37",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K030171",
+            "title": "Garda winter tires NordTrack 195/65 R15 215/60 R16 235/55 R18 225/45 R17 GA-528322",
+            "category": "Car parts and accessories",
+            "price": "79.59",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009589",
+            "title": "Garda winter tyres",
+            "category": "Other",
+            "price": "37.88",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K015655",
+          "K020119",
+          "K031729",
+          "K034629",
+          "K042866",
+          "K047727",
+          "K057773",
+          "K065516",
+          "K066323",
+          "K089781",
+          "K097258",
+          "K007485",
+          "K008643",
+          "K012668",
+          "K014356",
+          "K022117",
+          "K024396",
+          "K029889",
+          "K033045",
+          "K036592"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-009",
+      "query": "rotex winter tyres 195-65/r 15",
+      "sku": "K045197",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K001767",
+          "K002899",
+          "K007673",
+          "K009293",
+          "K009424",
+          "K010386",
+          "K013983",
+          "K015755",
+          "K017597",
+          "K018726",
+          "K025765",
+          "K032520",
+          "K032914",
+          "K039472",
+          "K045197",
+          "K046075",
+          "K049225",
+          "K056858",
+          "K057466",
+          "K063540"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-010",
+      "query": "rotex winter tyres 205-55/r 16",
+      "sku": "K045197",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002248",
+          "K003029",
+          "K004550",
+          "K006042",
+          "K006710",
+          "K012552",
+          "K018818",
+          "K029567",
+          "K029631",
+          "K032318",
+          "K032490",
+          "K035373",
+          "K035882",
+          "K036712",
+          "K041399",
+          "K047814",
+          "K053659",
+          "K054107",
+          "K058057",
+          "K061828"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-011",
+      "query": "stelo winter tyres 205/55 R16",
+      "sku": "K089287",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "205/55R16",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004277",
+          "K010621",
+          "K017354",
+          "K021474",
+          "K028464",
+          "K039689",
+          "K041271",
+          "K041573",
+          "K043212",
+          "K044357",
+          "K047312",
+          "K053620",
+          "K053697",
+          "K054633",
+          "K066075",
+          "K066854",
+          "K083150",
+          "K087691",
+          "K089015",
+          "K089198"
+        ],
+        "field_flags": [
+          {
+            "sku": "K021474",
+            "title": "Stelo winter tires 195/65 R15 205/55 R16 225/45 R17 235/55 R18 ST-139040",
+            "category": "Car parts and accessories",
+            "price": "29.83",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K041573",
+            "title": "Stelo winter tyres 225/45 R17 Polar 205/55 R16 235/55 R18 215/60 R16 ST-233059",
+            "category": "Car parts and accessories",
+            "price": "129.48",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K053620",
+            "title": "Stelo winter tires 235/55 R18 215/60 R16 205/55 R16 225/45 R17",
+            "category": "Car parts and accessories",
+            "price": "39.15",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004277",
+          "K010621",
+          "K017354",
+          "K028464",
+          "K039689",
+          "K041271",
+          "K043212",
+          "K044357",
+          "K047312",
+          "K053697",
+          "K054633",
+          "K066075",
+          "K066854",
+          "K083150",
+          "K087691",
+          "K089015",
+          "K089198",
+          "K090650",
+          "K097298",
+          "K015539"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-012",
+      "query": "stelo winter tyres 215/60 R16",
+      "sku": "K089287",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "205/55R16",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001498",
+          "K011078",
+          "K029711",
+          "K030085",
+          "K041573",
+          "K045683",
+          "K048693",
+          "K050947",
+          "K053620",
+          "K070971",
+          "K071994",
+          "K074975",
+          "K077950",
+          "K087720",
+          "K089686",
+          "K090651",
+          "K091963",
+          "K094561",
+          "K096098",
+          "K021474"
+        ],
+        "field_flags": [
+          {
+            "sku": "K041573",
+            "title": "Stelo winter tyres 225/45 R17 Polar 205/55 R16 235/55 R18 215/60 R16 ST-233059",
+            "category": "Car parts and accessories",
+            "price": "129.48",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K045683",
+            "title": "Stelo winter tyres IceGrip 235/55 R18 195/65 R15 215/60 R16",
+            "category": "Car parts and accessories",
+            "price": "56.72",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K053620",
+            "title": "Stelo winter tires 235/55 R18 215/60 R16 205/55 R16 225/45 R17",
+            "category": "Car parts and accessories",
+            "price": "39.15",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070971",
+            "title": "Stelo studded tyres 215/60 R16 Polar",
+            "category": "Other",
+            "price": "52.26",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K071994",
+            "title": "Stelo winter tyres 215/60 R16 Polar",
+            "category": "Other",
+            "price": "49.93",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K091963",
+            "title": "Stelo winter tyres 225/45 R17 215/60 R16 205/55 R16 ST-755117",
+            "category": "Car parts and accessories",
+            "price": "42.32",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021474",
+            "title": "Stelo winter tires 195/65 R15 205/55 R16 225/45 R17 235/55 R18 ST-139040",
+            "category": "Car parts and accessories",
+            "price": "29.83",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001498",
+          "K011078",
+          "K029711",
+          "K030085",
+          "K048693",
+          "K050947",
+          "K074975",
+          "K077950",
+          "K087720",
+          "K089686",
+          "K090651",
+          "K094561",
+          "K096098",
+          "K011725",
+          "K012764",
+          "K020238",
+          "K023118",
+          "K032093",
+          "K035819",
+          "K041710"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-013",
+      "query": "stelo winter tyres 215-60/r 16",
+      "sku": "K011078",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "215/60R16",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K001498",
+          "K011078",
+          "K011725",
+          "K012764",
+          "K020238",
+          "K023118",
+          "K029711",
+          "K030085",
+          "K032093",
+          "K035819",
+          "K041710",
+          "K045913",
+          "K048693",
+          "K050947",
+          "K055267",
+          "K059458",
+          "K061701",
+          "K065774",
+          "K070674",
+          "K072862"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-014",
+      "query": "stelo winter tyres 225-45/r 17",
+      "sku": "K011078",
+      "field": "tyre_size",
+      "requested": "225/45R17",
+      "known": "215/60R16",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K009203",
+          "K015170",
+          "K017771",
+          "K017860",
+          "K021108",
+          "K022182",
+          "K023970",
+          "K029893",
+          "K030159",
+          "K031141",
+          "K031791",
+          "K037229",
+          "K042928",
+          "K043601",
+          "K045554",
+          "K046233",
+          "K047220",
+          "K049045",
+          "K049837",
+          "K050442"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-015",
+      "query": "vimar winter tyres 205/55 R16",
+      "sku": "K009488",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "205/55R16",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001712",
+          "K004165",
+          "K005151",
+          "K009267",
+          "K010409",
+          "K014025",
+          "K017156",
+          "K034546",
+          "K046767",
+          "K050799",
+          "K059850",
+          "K064329",
+          "K070457",
+          "K071873",
+          "K073252",
+          "K074800",
+          "K085087",
+          "K094294",
+          "K096031",
+          "K098483"
+        ],
+        "field_flags": [
+          {
+            "sku": "K009267",
+            "title": "Vimar studded tyres 235/55 R18 225/45 R17 215/60 R16 205/55 R16",
+            "category": "Car parts and accessories",
+            "price": "87.15",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K017156",
+            "title": "Vimar winter tires 235/55 R18 205/55 R16 215/60 R16 195/65 R15 VI-435770",
+            "category": "Other",
+            "price": "98.17",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K034546",
+            "title": "Vimar winter tyres 205/55 R16",
+            "category": "Other",
+            "price": "46.68",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K073252",
+            "title": "Vimar winter tires 205/55 R16",
+            "category": "Other",
+            "price": "115.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K085087",
+            "title": "Vimar studded tyres IceGrip 195/65 R15 205/55 R16 215/60 R16",
+            "category": "Car parts and accessories",
+            "price": "24.23",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K001712",
+          "K004165",
+          "K005151",
+          "K010409",
+          "K014025",
+          "K046767",
+          "K050799",
+          "K059850",
+          "K064329",
+          "K070457",
+          "K071873",
+          "K074800",
+          "K094294",
+          "K096031",
+          "K098483",
+          "K001950",
+          "K009434",
+          "K009488",
+          "K014740",
+          "K025032"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-016",
+      "query": "vimar winter tyres 215/60 R16",
+      "sku": "K009488",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "205/55R16",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002533",
+          "K009267",
+          "K011239",
+          "K011554",
+          "K016947",
+          "K017156",
+          "K022340",
+          "K030737",
+          "K041815",
+          "K045816",
+          "K046950",
+          "K047573",
+          "K047851",
+          "K048254",
+          "K050006",
+          "K051548",
+          "K062853",
+          "K064194",
+          "K075074",
+          "K078161"
+        ],
+        "field_flags": [
+          {
+            "sku": "K009267",
+            "title": "Vimar studded tyres 235/55 R18 225/45 R17 215/60 R16 205/55 R16",
+            "category": "Car parts and accessories",
+            "price": "87.15",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K016947",
+            "title": "Vimar studded tyres 195/65 R15 235/55 R18 225/45 R17 215/60 R16",
+            "category": "Car parts and accessories",
+            "price": "39.13",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K017156",
+            "title": "Vimar winter tires 235/55 R18 205/55 R16 215/60 R16 195/65 R15 VI-435770",
+            "category": "Other",
+            "price": "98.17",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K022340",
+            "title": "Vimar winter tires 215/60 R16 VI-176035",
+            "category": "Other",
+            "price": "58.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K030737",
+            "title": "Vimar winter tires 215/60 R16 Polar NordTrack IceGrip VI-251036",
+            "category": "Other",
+            "price": "28.71",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K045816",
+            "title": "Vimar winter tires 225/45 R17 215/60 R16 VI-620213",
+            "category": "Car parts and accessories",
+            "price": "54.48",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K064194",
+            "title": "Vimar winter tyres 235/55 R18 215/60 R16 195/65 R15 225/45 R17",
+            "category": "Car parts and accessories",
+            "price": "48.1",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K075074",
+            "title": "Vimar winter tyres 215/60 R16",
+            "category": "Other",
+            "price": "92.94",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078161",
+            "title": "Vimar winter tyres 195/65 R15 225/45 R17 215/60 R16",
+            "category": "Car parts and accessories",
+            "price": "89.96",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002533",
+          "K011239",
+          "K011554",
+          "K041815",
+          "K046950",
+          "K047573",
+          "K047851",
+          "K048254",
+          "K050006",
+          "K051548",
+          "K062853",
+          "K001741",
+          "K008587",
+          "K009600",
+          "K028433",
+          "K031605",
+          "K036443",
+          "K050842",
+          "K057434",
+          "K066781"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-017",
+      "query": "brakon winter tyres 215-60/r 16",
+      "sku": "K073250",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "215/60R16",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002811",
+          "K002847",
+          "K003163",
+          "K004330",
+          "K004555",
+          "K007587",
+          "K018291",
+          "K019343",
+          "K025075",
+          "K025324",
+          "K026351",
+          "K030208",
+          "K046002",
+          "K051929",
+          "K054489",
+          "K055442",
+          "K055846",
+          "K056619",
+          "K057005",
+          "K058532"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-018",
+      "query": "brakon winter tyres 225-45/r 17",
+      "sku": "K073250",
+      "field": "tyre_size",
+      "requested": "225/45R17",
+      "known": "215/60R16",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001407",
+          "K001503",
+          "K002050",
+          "K008320",
+          "K008666",
+          "K008795",
+          "K009498",
+          "K012404",
+          "K017635",
+          "K019436",
+          "K021531",
+          "K022345",
+          "K022981",
+          "K024534",
+          "K031580",
+          "K031796",
+          "K032328",
+          "K032784",
+          "K033236",
+          "K043670"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-019",
+      "query": "stelo winter tyres 195/65 R15",
+      "sku": "K084369",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001615",
+          "K003023",
+          "K003810",
+          "K014259",
+          "K016108",
+          "K017979",
+          "K021474",
+          "K026297",
+          "K045683",
+          "K050361",
+          "K055051",
+          "K060717",
+          "K063096",
+          "K063206",
+          "K063411",
+          "K063422",
+          "K067292",
+          "K073292",
+          "K074472",
+          "K078321"
+        ],
+        "field_flags": [
+          {
+            "sku": "K001615",
+            "title": "Stelo winter tires 195/65 R15",
+            "category": "Other",
+            "price": "67.11",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021474",
+            "title": "Stelo winter tires 195/65 R15 205/55 R16 225/45 R17 235/55 R18 ST-139040",
+            "category": "Car parts and accessories",
+            "price": "29.83",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K045683",
+            "title": "Stelo winter tyres IceGrip 235/55 R18 195/65 R15 215/60 R16",
+            "category": "Car parts and accessories",
+            "price": "56.72",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003023",
+          "K003810",
+          "K014259",
+          "K016108",
+          "K017979",
+          "K026297",
+          "K050361",
+          "K055051",
+          "K060717",
+          "K063096",
+          "K063206",
+          "K063411",
+          "K063422",
+          "K067292",
+          "K073292",
+          "K074472",
+          "K078321",
+          "K079949",
+          "K088541",
+          "K090216"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-020",
+      "query": "stelo winter tyres 205/55 R16",
+      "sku": "K084369",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "195/65R15",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004277",
+          "K010621",
+          "K017354",
+          "K021474",
+          "K028464",
+          "K039689",
+          "K041271",
+          "K041573",
+          "K043212",
+          "K044357",
+          "K047312",
+          "K053620",
+          "K053697",
+          "K054633",
+          "K066075",
+          "K066854",
+          "K083150",
+          "K087691",
+          "K089015",
+          "K089198"
+        ],
+        "field_flags": [
+          {
+            "sku": "K021474",
+            "title": "Stelo winter tires 195/65 R15 205/55 R16 225/45 R17 235/55 R18 ST-139040",
+            "category": "Car parts and accessories",
+            "price": "29.83",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K041573",
+            "title": "Stelo winter tyres 225/45 R17 Polar 205/55 R16 235/55 R18 215/60 R16 ST-233059",
+            "category": "Car parts and accessories",
+            "price": "129.48",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K053620",
+            "title": "Stelo winter tires 235/55 R18 215/60 R16 205/55 R16 225/45 R17",
+            "category": "Car parts and accessories",
+            "price": "39.15",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004277",
+          "K010621",
+          "K017354",
+          "K028464",
+          "K039689",
+          "K041271",
+          "K043212",
+          "K044357",
+          "K047312",
+          "K053697",
+          "K054633",
+          "K066075",
+          "K066854",
+          "K083150",
+          "K087691",
+          "K089015",
+          "K089198",
+          "K090650",
+          "K097298",
+          "K015539"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-021",
+      "query": "miro jacket size small",
+      "sku": "K096616",
+      "field": "size",
+      "requested": "S",
+      "known": "S",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001748",
+          "K001804",
+          "K002733",
+          "K009894",
+          "K011852",
+          "K012458",
+          "K014733",
+          "K017966",
+          "K021459",
+          "K023976",
+          "K024660",
+          "K025611",
+          "K028255",
+          "K028380",
+          "K035290",
+          "K046461",
+          "K047848",
+          "K050116",
+          "K050155",
+          "K051564"
+        ],
+        "field_flags": [
+          {
+            "sku": "K017966",
+            "title": "Miro jacket cotton",
+            "category": "Apparel and shoes",
+            "price": "32.54",
+            "evidence": [
+              {
+                "label": "Apparel size",
+                "value": "S",
+                "source": "Seller attribute"
+              }
+            ],
+            "recovered": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-022",
+      "query": "miro jacket size medium",
+      "sku": "K096616",
+      "field": "size",
+      "requested": "M",
+      "known": "S",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000387",
+          "K008342",
+          "K013545",
+          "K015839",
+          "K017118",
+          "K018117",
+          "K018515",
+          "K018803",
+          "K028515",
+          "K029661",
+          "K029988",
+          "K034299",
+          "K037828",
+          "K044839",
+          "K053102",
+          "K060871",
+          "K061602",
+          "K061958",
+          "K065326",
+          "K065835"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-023",
+      "query": "tarn jacket XS",
+      "sku": "K011977",
+      "field": "size",
+      "requested": "XS",
+      "known": "XS",
+      "source": "listing title",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K011977",
+          "K022160",
+          "K027441",
+          "K034904",
+          "K047915",
+          "K058816",
+          "K063247",
+          "K063391",
+          "K068869",
+          "K069905",
+          "K084270",
+          "K084893",
+          "K087005",
+          "K089599",
+          "K092077",
+          "K095142",
+          "K002232",
+          "K007536",
+          "K013642",
+          "K016457"
+        ],
+        "field_flags": [
+          {
+            "sku": "K089599",
+            "title": "Tarn jacket XXL XS M XL",
+            "category": "Apparel and shoes",
+            "price": "40.06",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K011977",
+          "K022160",
+          "K027441",
+          "K034904",
+          "K047915",
+          "K058816",
+          "K063247",
+          "K063391",
+          "K068869",
+          "K069905",
+          "K084270",
+          "K084893",
+          "K087005",
+          "K092077",
+          "K095142",
+          "K002232",
+          "K007536",
+          "K013642",
+          "K016457",
+          "K023548"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-024",
+      "query": "tarn jacket S",
+      "sku": "K011977",
+      "field": "size",
+      "requested": "S",
+      "known": "XS",
+      "source": "listing title",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K006133",
+          "K011333",
+          "K021992",
+          "K024092",
+          "K025682",
+          "K026463",
+          "K027972",
+          "K028357",
+          "K032070",
+          "K035494",
+          "K041361",
+          "K047542",
+          "K050996",
+          "K057799",
+          "K062456",
+          "K062523",
+          "K070630",
+          "K071052",
+          "K072448",
+          "K076138"
+        ],
+        "field_flags": [
+          {
+            "sku": "K028357",
+            "title": "Tarn jacket S",
+            "category": "Other",
+            "price": "24.18",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K041361",
+            "title": "Tarn jacket yellow S wool",
+            "category": "Other",
+            "price": "54.86",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K057799",
+            "title": "Tarn jacket purple S polyester",
+            "category": "Other",
+            "price": "57.91",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K006133",
+          "K011333",
+          "K021992",
+          "K024092",
+          "K025682",
+          "K026463",
+          "K027972",
+          "K032070",
+          "K035494",
+          "K047542",
+          "K050996",
+          "K062456",
+          "K062523",
+          "K070630",
+          "K071052",
+          "K072448",
+          "K076138",
+          "K079128",
+          "K002843",
+          "K003182"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-025",
+      "query": "tarn jacket size double extra large",
+      "sku": "K091714",
+      "field": "size",
+      "requested": "XXL",
+      "known": "XXL",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001255",
+          "K006852",
+          "K007064",
+          "K008557",
+          "K010885",
+          "K012845",
+          "K018379",
+          "K019022",
+          "K022541",
+          "K023221",
+          "K027537",
+          "K028071",
+          "K035204",
+          "K042337",
+          "K044810",
+          "K046664",
+          "K051261",
+          "K051822",
+          "K052210",
+          "K056835"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-026",
+      "query": "tarn jacket size extra small",
+      "sku": "K091714",
+      "field": "size",
+      "requested": "XS",
+      "known": "XXL",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002232",
+          "K007536",
+          "K011977",
+          "K013642",
+          "K016457",
+          "K022160",
+          "K023548",
+          "K024494",
+          "K025089",
+          "K027441",
+          "K030219",
+          "K034904",
+          "K040814",
+          "K046929",
+          "K047915",
+          "K048127",
+          "K053277",
+          "K058816",
+          "K063247",
+          "K063391"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-027",
+      "query": "velo jacket XL",
+      "sku": "K032350",
+      "field": "size",
+      "requested": "XL",
+      "known": "XL",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003948",
+          "K028001",
+          "K028241",
+          "K028257",
+          "K028384",
+          "K033547",
+          "K041510",
+          "K042598",
+          "K043216",
+          "K054138",
+          "K055065",
+          "K062360",
+          "K065404",
+          "K069486",
+          "K086547",
+          "K089382",
+          "K005678",
+          "K016450",
+          "K020070",
+          "K020516"
+        ],
+        "field_flags": [
+          {
+            "sku": "K028241",
+            "title": "Velo jacket black XL",
+            "category": "Other",
+            "price": "36.24",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K042598",
+            "title": "Velo jacket S XL L XS VE-735190",
+            "category": "Other",
+            "price": "30.47",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K043216",
+            "title": "Velo jacket wool L M XL VE-452655",
+            "category": "Apparel and shoes",
+            "price": "30.4",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K054138",
+            "title": "Velo jacket XL XXL S L",
+            "category": "Apparel and shoes",
+            "price": "45.51",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K003948",
+          "K028001",
+          "K028257",
+          "K028384",
+          "K033547",
+          "K041510",
+          "K055065",
+          "K062360",
+          "K065404",
+          "K069486",
+          "K086547",
+          "K089382",
+          "K005678",
+          "K016450",
+          "K020070",
+          "K020516",
+          "K027958",
+          "K032350",
+          "K034783",
+          "K043716"
+        ],
+        "field_flags": [
+          {
+            "sku": "K043716",
+            "title": "Velo jacket wool leather",
+            "category": "Apparel and shoes",
+            "price": "26.77",
+            "evidence": [
+              {
+                "label": "Apparel size",
+                "value": "XL",
+                "source": "Seller attribute"
+              }
+            ],
+            "recovered": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-028",
+      "query": "velo jacket XXL",
+      "sku": "K032350",
+      "field": "size",
+      "requested": "XXL",
+      "known": "XL",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002163",
+          "K017978",
+          "K018021",
+          "K025614",
+          "K051968",
+          "K052905",
+          "K054138",
+          "K055861",
+          "K057586",
+          "K072270",
+          "K077393",
+          "K080391",
+          "K088845",
+          "K090398",
+          "K000731",
+          "K003804",
+          "K006552",
+          "K007949",
+          "K011870",
+          "K014531"
+        ],
+        "field_flags": [
+          {
+            "sku": "K002163",
+            "title": "Velo jacket XXL XS M L S VE-155139",
+            "category": "Apparel and shoes",
+            "price": "54.71",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K054138",
+            "title": "Velo jacket XL XXL S L",
+            "category": "Apparel and shoes",
+            "price": "45.51",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K088845",
+            "title": "Velo jacket black XXL leather",
+            "category": "Other",
+            "price": "27.25",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K006552",
+            "title": "Velo jacket",
+            "category": "Other",
+            "price": "84.89",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K017978",
+          "K018021",
+          "K025614",
+          "K051968",
+          "K052905",
+          "K055861",
+          "K057586",
+          "K072270",
+          "K077393",
+          "K080391",
+          "K090398",
+          "K000731",
+          "K003804",
+          "K007949",
+          "K011870",
+          "K014531",
+          "K026950",
+          "K029927",
+          "K048222",
+          "K051803"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-029",
+      "query": "tarn jacket size medium",
+      "sku": "K084552",
+      "field": "size",
+      "requested": "M",
+      "known": "M",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001565",
+          "K001750",
+          "K007244",
+          "K008558",
+          "K012641",
+          "K019953",
+          "K021050",
+          "K023193",
+          "K029230",
+          "K029935",
+          "K030756",
+          "K033893",
+          "K035267",
+          "K038634",
+          "K040884",
+          "K042241",
+          "K042823",
+          "K046923",
+          "K053789",
+          "K054858"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-030",
+      "query": "tarn jacket size large",
+      "sku": "K084552",
+      "field": "size",
+      "requested": "L",
+      "known": "M",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004623",
+          "K006023",
+          "K008934",
+          "K010701",
+          "K023851",
+          "K024395",
+          "K027701",
+          "K028583",
+          "K040753",
+          "K049078",
+          "K049180",
+          "K049485",
+          "K049776",
+          "K052373",
+          "K052707",
+          "K065483",
+          "K067844",
+          "K073033",
+          "K075033",
+          "K077355"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-031",
+      "query": "arvin jacket XL",
+      "sku": "K029079",
+      "field": "size",
+      "requested": "XL",
+      "known": "XL",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K005039",
+          "K005393",
+          "K008720",
+          "K009723",
+          "K010402",
+          "K014476",
+          "K029192",
+          "K032675",
+          "K034137",
+          "K037910",
+          "K043684",
+          "K046225",
+          "K050725",
+          "K051784",
+          "K053586",
+          "K055721",
+          "K061979",
+          "K063551",
+          "K079948",
+          "K082269"
+        ],
+        "field_flags": [
+          {
+            "sku": "K010402",
+            "title": "Arvin jacket XXL XL L XS S AR-610358",
+            "category": "Apparel and shoes",
+            "price": "15.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K014476",
+            "title": "Arvin jacket XS L S XL AR-709416",
+            "category": "Apparel and shoes",
+            "price": "35.86",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K029192",
+            "title": "Arvin jacket XS XL L AR-910694",
+            "category": "Apparel and shoes",
+            "price": "48.34",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K032675",
+            "title": "Arvin jacket XL S L M XXL",
+            "category": "Other",
+            "price": "62.0",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K037910",
+            "title": "Arvin jacket blue S XL XS AR-509057",
+            "category": "Apparel and shoes",
+            "price": "40.15",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K043684",
+            "title": "Arvin jacket M S XL AR-661351",
+            "category": "Apparel and shoes",
+            "price": "47.51",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K061979",
+            "title": "Arvin jacket black XL polyester AR-520520",
+            "category": "Other",
+            "price": "74.67",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K063551",
+            "title": "Arvin jacket purple polyester S XL XXL AR-224904",
+            "category": "Apparel and shoes",
+            "price": "22.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K082269",
+            "title": "Arvin jacket L XXL S XL",
+            "category": "Apparel and shoes",
+            "price": "37.13",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K005039",
+          "K005393",
+          "K008720",
+          "K009723",
+          "K034137",
+          "K046225",
+          "K050725",
+          "K051784",
+          "K053586",
+          "K055721",
+          "K079948",
+          "K089911",
+          "K091113",
+          "K003517",
+          "K003838",
+          "K004235",
+          "K029079",
+          "K033158",
+          "K035755",
+          "K036359"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-032",
+      "query": "arvin jacket XXL",
+      "sku": "K029079",
+      "field": "size",
+      "requested": "XXL",
+      "known": "XL",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K010402",
+          "K012619",
+          "K016266",
+          "K018124",
+          "K018182",
+          "K026035",
+          "K027316",
+          "K032675",
+          "K034221",
+          "K034586",
+          "K036280",
+          "K039644",
+          "K050267",
+          "K057216",
+          "K060599",
+          "K061015",
+          "K062973",
+          "K063551",
+          "K063669",
+          "K067294"
+        ],
+        "field_flags": [
+          {
+            "sku": "K010402",
+            "title": "Arvin jacket XXL XL L XS S AR-610358",
+            "category": "Apparel and shoes",
+            "price": "15.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K018182",
+            "title": "Arvin jacket XXL polyester",
+            "category": "Other",
+            "price": "78.3",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K032675",
+            "title": "Arvin jacket XL S L M XXL",
+            "category": "Other",
+            "price": "62.0",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K050267",
+            "title": "Arvin jacket M S XXL",
+            "category": "Other",
+            "price": "38.12",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K057216",
+            "title": "Arvin jacket XXL wool",
+            "category": "Other",
+            "price": "72.11",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K062973",
+            "title": "Arvin jacket XXL XS L M",
+            "category": "Apparel and shoes",
+            "price": "136.97",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K063551",
+            "title": "Arvin jacket purple polyester S XL XXL AR-224904",
+            "category": "Apparel and shoes",
+            "price": "22.09",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K012619",
+          "K016266",
+          "K018124",
+          "K026035",
+          "K027316",
+          "K034221",
+          "K034586",
+          "K036280",
+          "K039644",
+          "K060599",
+          "K061015",
+          "K063669",
+          "K067294",
+          "K075044",
+          "K078095",
+          "K078781",
+          "K086652",
+          "K088071",
+          "K090796",
+          "K093095"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-033",
+      "query": "kessa jacket size small",
+      "sku": "K009401",
+      "field": "size",
+      "requested": "S",
+      "known": "S",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K009401",
+          "K009920",
+          "K013347",
+          "K018573",
+          "K020380",
+          "K031223",
+          "K032156",
+          "K034193",
+          "K040252",
+          "K042835",
+          "K046031",
+          "K054572",
+          "K054884",
+          "K056870",
+          "K057652",
+          "K057688",
+          "K062025",
+          "K064445",
+          "K066802",
+          "K070803"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-034",
+      "query": "kessa jacket size medium",
+      "sku": "K009401",
+      "field": "size",
+      "requested": "M",
+      "known": "S",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001210",
+          "K004190",
+          "K008940",
+          "K010704",
+          "K013004",
+          "K015282",
+          "K015592",
+          "K015863",
+          "K017656",
+          "K017796",
+          "K022635",
+          "K026030",
+          "K027906",
+          "K028243",
+          "K031355",
+          "K032534",
+          "K032670",
+          "K037966",
+          "K040830",
+          "K041457"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-035",
+      "query": "ostra jacket XL",
+      "sku": "K039026",
+      "field": "size",
+      "requested": "XL",
+      "known": "XL",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K004020",
+          "K004353",
+          "K006603",
+          "K016741",
+          "K021834",
+          "K026630",
+          "K030640",
+          "K032322",
+          "K039026",
+          "K039030",
+          "K039212",
+          "K048080",
+          "K049324",
+          "K056363",
+          "K057759",
+          "K063303",
+          "K071503",
+          "K078515",
+          "K079092",
+          "K081011"
+        ],
+        "field_flags": [
+          {
+            "sku": "K039030",
+            "title": "Ostra jacket black XXL XL XS M",
+            "category": "Apparel and shoes",
+            "price": "26.68",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K004020",
+          "K004353",
+          "K006603",
+          "K016741",
+          "K021834",
+          "K026630",
+          "K030640",
+          "K032322",
+          "K039026",
+          "K039212",
+          "K048080",
+          "K049324",
+          "K056363",
+          "K057759",
+          "K063303",
+          "K071503",
+          "K078515",
+          "K079092",
+          "K081011",
+          "K082539"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-036",
+      "query": "ostra jacket XXL",
+      "sku": "K039026",
+      "field": "size",
+      "requested": "XXL",
+      "known": "XL",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K014905",
+          "K023062",
+          "K031420",
+          "K032308",
+          "K039030",
+          "K040447",
+          "K041948",
+          "K051691",
+          "K054055",
+          "K062411",
+          "K063059",
+          "K063256",
+          "K066864",
+          "K069207",
+          "K075427",
+          "K092451",
+          "K000818",
+          "K004487",
+          "K005230",
+          "K009932"
+        ],
+        "field_flags": [
+          {
+            "sku": "K039030",
+            "title": "Ostra jacket black XXL XL XS M",
+            "category": "Apparel and shoes",
+            "price": "26.68",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K051691",
+            "title": "Ostra jacket XXL linen OS-531106",
+            "category": "Other",
+            "price": "84.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K063059",
+            "title": "Ostra jacket beige XXL",
+            "category": "Other",
+            "price": "27.36",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K066864",
+            "title": "Ostra jacket XS S XXL OS-194803",
+            "category": "Apparel and shoes",
+            "price": "17.69",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K014905",
+          "K023062",
+          "K031420",
+          "K032308",
+          "K040447",
+          "K041948",
+          "K054055",
+          "K062411",
+          "K063256",
+          "K069207",
+          "K075427",
+          "K092451",
+          "K000818",
+          "K004487",
+          "K005230",
+          "K009932",
+          "K013156",
+          "K014224",
+          "K014574",
+          "K017175"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-037",
+      "query": "miro jacket size large",
+      "sku": "K001905",
+      "field": "size",
+      "requested": "L",
+      "known": "L",
+      "source": "listing title",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K000967",
+          "K001905",
+          "K006203",
+          "K007023",
+          "K010927",
+          "K011041",
+          "K016668",
+          "K017928",
+          "K018001",
+          "K020454",
+          "K020537",
+          "K021172",
+          "K021503",
+          "K022792",
+          "K026998",
+          "K027184",
+          "K027824",
+          "K029410",
+          "K031811",
+          "K038325"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-038",
+      "query": "miro jacket size extra large",
+      "sku": "K001905",
+      "field": "size",
+      "requested": "XL",
+      "known": "L",
+      "source": "listing title",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003481",
+          "K010810",
+          "K012610",
+          "K017287",
+          "K017542",
+          "K018506",
+          "K018899",
+          "K020300",
+          "K022587",
+          "K025550",
+          "K031110",
+          "K031365",
+          "K033015",
+          "K033157",
+          "K034774",
+          "K044062",
+          "K044282",
+          "K046681",
+          "K046940",
+          "K050279"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-039",
+      "query": "velo jacket L",
+      "sku": "K024701",
+      "field": "size",
+      "requested": "L",
+      "known": "L",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002163",
+          "K003548",
+          "K006332",
+          "K007155",
+          "K008759",
+          "K009716",
+          "K015578",
+          "K024701",
+          "K027354",
+          "K027572",
+          "K036377",
+          "K038759",
+          "K042598",
+          "K043216",
+          "K054138",
+          "K059164",
+          "K063178",
+          "K063277",
+          "K072627",
+          "K076482"
+        ],
+        "field_flags": [
+          {
+            "sku": "K002163",
+            "title": "Velo jacket XXL XS M L S VE-155139",
+            "category": "Apparel and shoes",
+            "price": "54.71",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K003548",
+            "title": "Velo jacket yellow L linen VE-317145",
+            "category": "Other",
+            "price": "47.6",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K015578",
+            "title": "Velo jacket L",
+            "category": "Other",
+            "price": "15.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K038759",
+            "title": "Velo jacket XS L",
+            "category": "Apparel and shoes",
+            "price": "95.46",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K042598",
+            "title": "Velo jacket S XL L XS VE-735190",
+            "category": "Other",
+            "price": "30.47",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K043216",
+            "title": "Velo jacket wool L M XL VE-452655",
+            "category": "Apparel and shoes",
+            "price": "30.4",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K054138",
+            "title": "Velo jacket XL XXL S L",
+            "category": "Apparel and shoes",
+            "price": "45.51",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K006332",
+          "K007155",
+          "K008759",
+          "K009716",
+          "K024701",
+          "K027354",
+          "K027572",
+          "K036377",
+          "K059164",
+          "K063178",
+          "K063277",
+          "K072627",
+          "K076482",
+          "K081560",
+          "K097413",
+          "K098326",
+          "K098514",
+          "K001673",
+          "K002664",
+          "K018460"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-040",
+      "query": "velo jacket XL",
+      "sku": "K024701",
+      "field": "size",
+      "requested": "XL",
+      "known": "L",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003948",
+          "K028001",
+          "K028241",
+          "K028257",
+          "K028384",
+          "K033547",
+          "K041510",
+          "K042598",
+          "K043216",
+          "K054138",
+          "K055065",
+          "K062360",
+          "K065404",
+          "K069486",
+          "K086547",
+          "K089382",
+          "K005678",
+          "K016450",
+          "K020070",
+          "K020516"
+        ],
+        "field_flags": [
+          {
+            "sku": "K028241",
+            "title": "Velo jacket black XL",
+            "category": "Other",
+            "price": "36.24",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K042598",
+            "title": "Velo jacket S XL L XS VE-735190",
+            "category": "Other",
+            "price": "30.47",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K043216",
+            "title": "Velo jacket wool L M XL VE-452655",
+            "category": "Apparel and shoes",
+            "price": "30.4",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K054138",
+            "title": "Velo jacket XL XXL S L",
+            "category": "Apparel and shoes",
+            "price": "45.51",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003948",
+          "K028001",
+          "K028257",
+          "K028384",
+          "K033547",
+          "K041510",
+          "K055065",
+          "K062360",
+          "K065404",
+          "K069486",
+          "K086547",
+          "K089382",
+          "K005678",
+          "K016450",
+          "K020070",
+          "K020516",
+          "K027958",
+          "K032350",
+          "K034783",
+          "K043716"
+        ],
+        "field_flags": [
+          {
+            "sku": "K043716",
+            "title": "Velo jacket wool leather",
+            "category": "Apparel and shoes",
+            "price": "26.77",
+            "evidence": [
+              {
+                "label": "Apparel size",
+                "value": "XL",
+                "source": "Seller attribute"
+              }
+            ],
+            "recovered": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-041",
+      "query": "lumo boots EU 46",
+      "sku": "K062533",
+      "field": "shoe_size",
+      "requested": "46",
+      "known": "46",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K003950",
+          "K011541",
+          "K015325",
+          "K015402",
+          "K019183",
+          "K024495",
+          "K028457",
+          "K033703",
+          "K036675",
+          "K037064",
+          "K038831",
+          "K040021",
+          "K041288",
+          "K044704",
+          "K060688",
+          "K061745",
+          "K062452",
+          "K062533",
+          "K064873",
+          "K099289"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-042",
+      "query": "lumo boots EU 36",
+      "sku": "K062533",
+      "field": "shoe_size",
+      "requested": "36",
+      "known": "46",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001174",
+          "K012470",
+          "K015442",
+          "K016095",
+          "K022291",
+          "K022590",
+          "K022845",
+          "K024313",
+          "K037377",
+          "K040520",
+          "K048632",
+          "K050397",
+          "K051519",
+          "K051833",
+          "K053440",
+          "K060180",
+          "K062722",
+          "K088953",
+          "K091906",
+          "K094901"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-043",
+      "query": "norda boots 45",
+      "sku": "K034601",
+      "field": "shoe_size",
+      "requested": "45",
+      "known": "45",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002582",
+          "K007104",
+          "K009674",
+          "K013589",
+          "K016208",
+          "K027302",
+          "K033408",
+          "K034601",
+          "K038163",
+          "K044049",
+          "K045027",
+          "K046394",
+          "K056506",
+          "K060765",
+          "K063054",
+          "K065520",
+          "K066797",
+          "K076506",
+          "K086963",
+          "K090078"
+        ],
+        "field_flags": [
+          {
+            "sku": "K002582",
+            "title": "Norda boots 45 37 39 38",
+            "category": "Apparel and shoes",
+            "price": "33.4",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007104",
+            "title": "Norda boots 45",
+            "category": "Other",
+            "price": "17.36",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009674",
+            "title": "Norda boots wool 45 36 40 46",
+            "category": "Apparel and shoes",
+            "price": "51.95",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K016208",
+            "title": "Norda boots 45 44 37 NO-590522",
+            "category": "Apparel and shoes",
+            "price": "83.18",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K027302",
+            "title": "Norda boots 36 45 43 NO-185886",
+            "category": "Apparel and shoes",
+            "price": "26.05",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K044049",
+            "title": "Norda boots green 42 denim 45 46 40 36 44 NO-949021",
+            "category": "Apparel and shoes",
+            "price": "18.34",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K013589",
+          "K033408",
+          "K034601",
+          "K038163",
+          "K045027",
+          "K046394",
+          "K056506",
+          "K060765",
+          "K063054",
+          "K065520",
+          "K066797",
+          "K076506",
+          "K086963",
+          "K090078",
+          "K094423",
+          "K096266",
+          "K098852",
+          "K007434",
+          "K020135",
+          "K021431"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-044",
+      "query": "norda boots 46",
+      "sku": "K034601",
+      "field": "shoe_size",
+      "requested": "46",
+      "known": "45",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K009674",
+          "K013216",
+          "K014956",
+          "K020660",
+          "K025007",
+          "K025222",
+          "K025847",
+          "K031675",
+          "K033803",
+          "K035377",
+          "K044049",
+          "K044397",
+          "K048682",
+          "K050730",
+          "K056974",
+          "K058836",
+          "K060106",
+          "K065071",
+          "K073240",
+          "K090801"
+        ],
+        "field_flags": [
+          {
+            "sku": "K009674",
+            "title": "Norda boots wool 45 36 40 46",
+            "category": "Apparel and shoes",
+            "price": "51.95",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K044049",
+            "title": "Norda boots green 42 denim 45 46 40 36 44 NO-949021",
+            "category": "Apparel and shoes",
+            "price": "18.34",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K056974",
+            "title": "Norda boots 44 40 46 36 38 NO-541263",
+            "category": "Apparel and shoes",
+            "price": "53.63",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K013216",
+          "K014956",
+          "K020660",
+          "K025007",
+          "K025222",
+          "K025847",
+          "K031675",
+          "K033803",
+          "K035377",
+          "K044397",
+          "K048682",
+          "K050730",
+          "K058836",
+          "K060106",
+          "K065071",
+          "K073240",
+          "K090801",
+          "K002090",
+          "K004473",
+          "K007715"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-045",
+      "query": "ostra boots EU 42",
+      "sku": "K020166",
+      "field": "shoe_size",
+      "requested": "42",
+      "known": "42",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K000507",
+          "K005550",
+          "K009012",
+          "K009265",
+          "K010017",
+          "K020166",
+          "K023157",
+          "K024243",
+          "K027384",
+          "K028529",
+          "K030112",
+          "K035360",
+          "K040970",
+          "K044610",
+          "K048946",
+          "K053260",
+          "K060362",
+          "K060409",
+          "K066512",
+          "K068305"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-046",
+      "query": "ostra boots EU 43",
+      "sku": "K020166",
+      "field": "shoe_size",
+      "requested": "43",
+      "known": "42",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K005752",
+          "K015761",
+          "K022539",
+          "K025646",
+          "K026114",
+          "K026180",
+          "K032269",
+          "K033365",
+          "K039477",
+          "K039830",
+          "K040187",
+          "K041959",
+          "K045514",
+          "K048570",
+          "K049809",
+          "K049862",
+          "K052872",
+          "K053295",
+          "K060382",
+          "K063897"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-047",
+      "query": "arvin boots 41",
+      "sku": "K088179",
+      "field": "shoe_size",
+      "requested": "41",
+      "known": "41",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K009068",
+          "K009777",
+          "K010990",
+          "K020801",
+          "K021038",
+          "K023510",
+          "K049461",
+          "K084505",
+          "K009912",
+          "K010726",
+          "K014266",
+          "K017067",
+          "K024537",
+          "K048976",
+          "K066377",
+          "K071439",
+          "K075961",
+          "K079542",
+          "K080053",
+          "K088000"
+        ],
+        "field_flags": [
+          {
+            "sku": "K009068",
+            "title": "Arvin boots 42 41 46",
+            "category": "Other",
+            "price": "52.3",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009777",
+            "title": "Arvin ankle boots red 41",
+            "category": "Other",
+            "price": "23.82",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K017067",
+            "title": "Arvin booties yellow wool",
+            "category": "Other",
+            "price": "46.53",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K010990",
+          "K020801",
+          "K021038",
+          "K023510",
+          "K049461",
+          "K084505",
+          "K009912",
+          "K010726",
+          "K014266",
+          "K024537",
+          "K048976",
+          "K066377",
+          "K071439",
+          "K075961",
+          "K079542",
+          "K080053",
+          "K088000",
+          "K088179",
+          "K092094"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-048",
+      "query": "arvin boots 42",
+      "sku": "K088179",
+      "field": "shoe_size",
+      "requested": "42",
+      "known": "41",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004061",
+          "K009068",
+          "K023252",
+          "K037464",
+          "K052109",
+          "K060684",
+          "K072551",
+          "K074517",
+          "K097114",
+          "K099874",
+          "K004088",
+          "K005153",
+          "K007302",
+          "K019949",
+          "K020371",
+          "K023560",
+          "K028627",
+          "K028969",
+          "K029966",
+          "K034653"
+        ],
+        "field_flags": [
+          {
+            "sku": "K009068",
+            "title": "Arvin boots 42 41 46",
+            "category": "Other",
+            "price": "52.3",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K023252",
+            "title": "Arvin booties red 42 AR-734935",
+            "category": "Other",
+            "price": "88.1",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K060684",
+            "title": "Arvin boots yellow wool 42 43 46 45",
+            "category": "Apparel and shoes",
+            "price": "69.64",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004061",
+          "K037464",
+          "K052109",
+          "K072551",
+          "K074517",
+          "K097114",
+          "K099874",
+          "K004088",
+          "K005153",
+          "K007302",
+          "K019949",
+          "K020371",
+          "K023560",
+          "K028627",
+          "K028969",
+          "K029966",
+          "K034653",
+          "K044346",
+          "K053186",
+          "K068963"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-049",
+      "query": "lumo boots EU 37",
+      "sku": "K043526",
+      "field": "shoe_size",
+      "requested": "37",
+      "known": "37",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002530",
+          "K004715",
+          "K012807",
+          "K016284",
+          "K026460",
+          "K037838",
+          "K043526",
+          "K044514",
+          "K045871",
+          "K057692",
+          "K060052",
+          "K061407",
+          "K061587",
+          "K066531",
+          "K073087",
+          "K073708",
+          "K078971",
+          "K081032",
+          "K087857",
+          "K089443"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-050",
+      "query": "lumo boots EU 38",
+      "sku": "K043526",
+      "field": "shoe_size",
+      "requested": "38",
+      "known": "37",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002579",
+          "K003451",
+          "K004036",
+          "K009479",
+          "K011615",
+          "K016784",
+          "K016862",
+          "K023230",
+          "K026576",
+          "K032410",
+          "K032680",
+          "K033509",
+          "K038442",
+          "K039642",
+          "K040807",
+          "K047989",
+          "K049507",
+          "K055206",
+          "K064178",
+          "K069988"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-051",
+      "query": "kessa boots 37",
+      "sku": "K042024",
+      "field": "shoe_size",
+      "requested": "37",
+      "known": "37",
+      "source": "listing title",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K015757",
+          "K016604",
+          "K022793",
+          "K026566",
+          "K042024",
+          "K046820",
+          "K047910",
+          "K048973",
+          "K062127",
+          "K063554",
+          "K067238",
+          "K072773",
+          "K076131",
+          "K082725",
+          "K006885",
+          "K008033",
+          "K016206",
+          "K021937",
+          "K041367",
+          "K041914"
+        ],
+        "field_flags": [
+          {
+            "sku": "K022793",
+            "title": "Kessa boots leather 43 37 39 45 36",
+            "category": "Apparel and shoes",
+            "price": "58.88",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K046820",
+            "title": "Kessa boots 45 cotton 37 46 40",
+            "category": "Apparel and shoes",
+            "price": "76.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K006885",
+            "title": "Kessa boots",
+            "category": "Other",
+            "price": "22.69",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K015757",
+          "K016604",
+          "K026566",
+          "K042024",
+          "K047910",
+          "K048973",
+          "K062127",
+          "K063554",
+          "K067238",
+          "K072773",
+          "K076131",
+          "K082725",
+          "K008033",
+          "K016206",
+          "K021937",
+          "K041367",
+          "K041914",
+          "K058661",
+          "K058926",
+          "K067570"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-052",
+      "query": "kessa boots 38",
+      "sku": "K042024",
+      "field": "shoe_size",
+      "requested": "38",
+      "known": "37",
+      "source": "listing title",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003222",
+          "K006110",
+          "K008985",
+          "K032734",
+          "K038833",
+          "K039413",
+          "K039801",
+          "K043401",
+          "K043917",
+          "K054546",
+          "K059526",
+          "K062788",
+          "K072050",
+          "K076370",
+          "K078271",
+          "K093235",
+          "K093530",
+          "K098468",
+          "K001147",
+          "K002826"
+        ],
+        "field_flags": [
+          {
+            "sku": "K098468",
+            "title": "Kessa boots brown 36 40 38",
+            "category": "Apparel and shoes",
+            "price": "57.8",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003222",
+          "K006110",
+          "K008985",
+          "K032734",
+          "K038833",
+          "K039413",
+          "K039801",
+          "K043401",
+          "K043917",
+          "K054546",
+          "K059526",
+          "K062788",
+          "K072050",
+          "K076370",
+          "K078271",
+          "K093235",
+          "K093530",
+          "K001147",
+          "K002826",
+          "K016479"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-053",
+      "query": "ostra boots EU 36",
+      "sku": "K005733",
+      "field": "shoe_size",
+      "requested": "36",
+      "known": "36",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K000891",
+          "K003080",
+          "K005733",
+          "K011036",
+          "K011642",
+          "K011884",
+          "K019565",
+          "K026438",
+          "K026820",
+          "K027662",
+          "K030644",
+          "K037088",
+          "K037204",
+          "K040930",
+          "K043536",
+          "K048278",
+          "K049363",
+          "K053878",
+          "K056542",
+          "K057802"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-054",
+      "query": "ostra boots EU 37",
+      "sku": "K005733",
+      "field": "shoe_size",
+      "requested": "37",
+      "known": "36",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000001",
+          "K009886",
+          "K012482",
+          "K013184",
+          "K020224",
+          "K023301",
+          "K024191",
+          "K024564",
+          "K033582",
+          "K035974",
+          "K036109",
+          "K056975",
+          "K058188",
+          "K075347",
+          "K075589",
+          "K076566",
+          "K081335",
+          "K082683",
+          "K087908",
+          "K088839"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-055",
+      "query": "tarn boots 39",
+      "sku": "K096095",
+      "field": "shoe_size",
+      "requested": "39",
+      "known": "39",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004311",
+          "K011022",
+          "K013555",
+          "K026356",
+          "K027716",
+          "K028331",
+          "K030864",
+          "K040035",
+          "K040190",
+          "K047954",
+          "K051430",
+          "K053692",
+          "K056250",
+          "K067053",
+          "K068344",
+          "K084957",
+          "K089640",
+          "K098417",
+          "K008026",
+          "K008071"
+        ],
+        "field_flags": [
+          {
+            "sku": "K026356",
+            "title": "Tarn booties yellow wool 39 40 41 46",
+            "category": "Apparel and shoes",
+            "price": "42.46",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K027716",
+            "title": "Tarn booties pink 39",
+            "category": "Apparel and shoes",
+            "price": "25.75",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K040035",
+            "title": "Tarn boots cotton 36 45 39 37",
+            "category": "Apparel and shoes",
+            "price": "81.69",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K040190",
+            "title": "Tarn booties 43 39 37 45",
+            "category": "Apparel and shoes",
+            "price": "33.05",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K067053",
+            "title": "Tarn boots 45 37 39 46 TA-507295",
+            "category": "Apparel and shoes",
+            "price": "53.34",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K068344",
+            "title": "Tarn boots leather 39 46 41 42",
+            "category": "Apparel and shoes",
+            "price": "32.34",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K089640",
+            "title": "Tarn booties blue 39 leather TA-516446",
+            "category": "Apparel and shoes",
+            "price": "91.84",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004311",
+          "K011022",
+          "K013555",
+          "K028331",
+          "K030864",
+          "K047954",
+          "K051430",
+          "K053692",
+          "K056250",
+          "K084957",
+          "K098417",
+          "K008026",
+          "K008071",
+          "K017861",
+          "K022618",
+          "K023570",
+          "K024535",
+          "K028636",
+          "K031657",
+          "K033895"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-056",
+      "query": "tarn boots 40",
+      "sku": "K096095",
+      "field": "shoe_size",
+      "requested": "40",
+      "known": "39",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K008208",
+          "K010652",
+          "K018775",
+          "K021883",
+          "K026356",
+          "K031018",
+          "K032501",
+          "K041853",
+          "K043448",
+          "K051518",
+          "K053585",
+          "K055403",
+          "K058653",
+          "K059898",
+          "K066095",
+          "K081767",
+          "K084199",
+          "K093403",
+          "K008741",
+          "K014688"
+        ],
+        "field_flags": [
+          {
+            "sku": "K010652",
+            "title": "Tarn ankle boots 40 38 46 41",
+            "category": "Apparel and shoes",
+            "price": "74.21",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021883",
+            "title": "Tarn ankle boots green 45 43 44 40",
+            "category": "Apparel and shoes",
+            "price": "67.84",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K026356",
+            "title": "Tarn booties yellow wool 39 40 41 46",
+            "category": "Apparel and shoes",
+            "price": "42.46",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K053585",
+            "title": "Tarn boots blue 40 linen",
+            "category": "Other",
+            "price": "49.03",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K066095",
+            "title": "Tarn boots 40",
+            "category": "Other",
+            "price": "61.51",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K093403",
+            "title": "Tarn boots 40 36 37",
+            "category": "Apparel and shoes",
+            "price": "19.37",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K008208",
+          "K018775",
+          "K031018",
+          "K032501",
+          "K041853",
+          "K043448",
+          "K051518",
+          "K055403",
+          "K058653",
+          "K059898",
+          "K081767",
+          "K084199",
+          "K008741",
+          "K014688",
+          "K020270",
+          "K032186",
+          "K032919",
+          "K032952",
+          "K033732",
+          "K033761"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-057",
+      "query": "ostra boots EU 44",
+      "sku": "K056380",
+      "field": "shoe_size",
+      "requested": "44",
+      "known": "44",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K008785",
+          "K010776",
+          "K019323",
+          "K020911",
+          "K021327",
+          "K034565",
+          "K034941",
+          "K037750",
+          "K040883",
+          "K047211",
+          "K047806",
+          "K049666",
+          "K051967",
+          "K056380",
+          "K060674",
+          "K061389",
+          "K067033",
+          "K067456",
+          "K070255",
+          "K070513"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-058",
+      "query": "ostra boots EU 45",
+      "sku": "K056380",
+      "field": "shoe_size",
+      "requested": "45",
+      "known": "44",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002499",
+          "K002898",
+          "K015053",
+          "K024249",
+          "K025442",
+          "K025574",
+          "K026301",
+          "K028253",
+          "K028432",
+          "K031947",
+          "K032632",
+          "K033644",
+          "K034385",
+          "K036434",
+          "K039402",
+          "K047541",
+          "K048163",
+          "K048901",
+          "K050742",
+          "K051040"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-059",
+      "query": "arvin boots 46",
+      "sku": "K025871",
+      "field": "shoe_size",
+      "requested": "46",
+      "known": "46",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K009068",
+          "K019837",
+          "K021904",
+          "K025812",
+          "K029673",
+          "K029838",
+          "K041657",
+          "K044013",
+          "K050949",
+          "K051767",
+          "K051907",
+          "K053399",
+          "K060684",
+          "K068607",
+          "K075092",
+          "K090039",
+          "K001648",
+          "K005136",
+          "K006191",
+          "K012759"
+        ],
+        "field_flags": [
+          {
+            "sku": "K009068",
+            "title": "Arvin boots 42 41 46",
+            "category": "Other",
+            "price": "52.3",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K025812",
+            "title": "Arvin boots 43 46 45 AR-698709",
+            "category": "Other",
+            "price": "86.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K041657",
+            "title": "Arvin booties 46",
+            "category": "Apparel and shoes",
+            "price": "99999.0",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K050949",
+            "title": "Arvin ankle boots 38 44 45 37 46",
+            "category": "Apparel and shoes",
+            "price": "22.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K053399",
+            "title": "Arvin boots 46 39 40 36",
+            "category": "Apparel and shoes",
+            "price": "15.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K060684",
+            "title": "Arvin boots yellow wool 42 43 46 45",
+            "category": "Apparel and shoes",
+            "price": "69.64",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K075092",
+            "title": "Arvin ankle boots 46 AR-377792",
+            "category": "Other",
+            "price": "40.23",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005136",
+            "title": "Arvin boots AR-558233",
+            "category": "Other",
+            "price": "42.35",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K006191",
+            "title": "Arvin boots 44 45 39 36",
+            "category": "Apparel and shoes",
+            "price": "46.37",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K019837",
+          "K021904",
+          "K029673",
+          "K029838",
+          "K044013",
+          "K051767",
+          "K051907",
+          "K068607",
+          "K090039",
+          "K001648",
+          "K012759",
+          "K025871",
+          "K029319",
+          "K042092",
+          "K071375",
+          "K074464",
+          "K075122",
+          "K077563",
+          "K079912",
+          "K081850"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-060",
+      "query": "arvin boots 36",
+      "sku": "K025871",
+      "field": "shoe_size",
+      "requested": "36",
+      "known": "46",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K006191",
+          "K009657",
+          "K015632",
+          "K025353",
+          "K033904",
+          "K036540",
+          "K053399",
+          "K055326",
+          "K059891",
+          "K089173",
+          "K000583",
+          "K002916",
+          "K007030",
+          "K008765",
+          "K013235",
+          "K014406",
+          "K025812",
+          "K029050",
+          "K030126",
+          "K044921"
+        ],
+        "field_flags": [
+          {
+            "sku": "K006191",
+            "title": "Arvin boots 44 45 39 36",
+            "category": "Apparel and shoes",
+            "price": "46.37",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009657",
+            "title": "Arvin boots 36 denim AR-569861",
+            "category": "Other",
+            "price": "32.1",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K015632",
+            "title": "Arvin ankle boots 36",
+            "category": "Other",
+            "price": "41.36",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K053399",
+            "title": "Arvin boots 46 39 40 36",
+            "category": "Apparel and shoes",
+            "price": "15.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K025812",
+            "title": "Arvin boots 43 46 45 AR-698709",
+            "category": "Other",
+            "price": "86.76",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K025353",
+          "K033904",
+          "K036540",
+          "K055326",
+          "K059891",
+          "K089173",
+          "K000583",
+          "K002916",
+          "K007030",
+          "K008765",
+          "K013235",
+          "K014406",
+          "K029050",
+          "K030126",
+          "K044921",
+          "K049314",
+          "K050631",
+          "K059225",
+          "K076474",
+          "K078640"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-061",
+      "query": "brakon oil filter BR923612",
+      "sku": "K013925",
+      "field": "article",
+      "requested": "BR923612",
+      "known": "BR923612",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K013925"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-062",
+      "query": "brakon oil filter BR923613",
+      "sku": "K013925",
+      "field": "article",
+      "requested": "BR923613",
+      "known": "BR923612",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-063",
+      "query": "rotex oil filter RO-729348",
+      "sku": "K071021",
+      "field": "article",
+      "requested": "RO729348",
+      "known": "RO729348",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K071021"
+        ],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K071021"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-064",
+      "query": "rotex oil filter RO-729349",
+      "sku": "K071021",
+      "field": "article",
+      "requested": "RO729349",
+      "known": "RO729348",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-065",
+      "query": "garda oil filter GA608076",
+      "sku": "K002536",
+      "field": "article",
+      "requested": "GA608076",
+      "known": "GA608076",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002536"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-066",
+      "query": "garda oil filter GA608077",
+      "sku": "K002536",
+      "field": "article",
+      "requested": "GA608077",
+      "known": "GA608076",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-067",
+      "query": "garda oil filter GA-590795",
+      "sku": "K064058",
+      "field": "article",
+      "requested": "GA590795",
+      "known": "GA590795",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K064058"
+        ],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K064058"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-068",
+      "query": "garda oil filter GA-590796",
+      "sku": "K064058",
+      "field": "article",
+      "requested": "GA590796",
+      "known": "GA590795",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-069",
+      "query": "vimar oil filter VI207105",
+      "sku": "K078841",
+      "field": "article",
+      "requested": "VI207105",
+      "known": "VI207105",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K078841"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-070",
+      "query": "vimar oil filter VI207106",
+      "sku": "K078841",
+      "field": "article",
+      "requested": "VI207106",
+      "known": "VI207105",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-071",
+      "query": "vimar oil filter VI-867315",
+      "sku": "K063177",
+      "field": "article",
+      "requested": "VI867315",
+      "known": "VI867315",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K063177"
+        ],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K063177"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-072",
+      "query": "vimar oil filter VI-867316",
+      "sku": "K063177",
+      "field": "article",
+      "requested": "VI867316",
+      "known": "VI867315",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-073",
+      "query": "brakon oil filter BR704739",
+      "sku": "K082379",
+      "field": "article",
+      "requested": "BR704739",
+      "known": "BR704739",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K082379"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-074",
+      "query": "brakon oil filter BR704730",
+      "sku": "K082379",
+      "field": "article",
+      "requested": "BR704730",
+      "known": "BR704739",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-075",
+      "query": "stelo oil filter ST-260174",
+      "sku": "K030189",
+      "field": "article",
+      "requested": "ST260174",
+      "known": "ST260174",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K030189"
+        ],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K030189"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-076",
+      "query": "stelo oil filter ST-260175",
+      "sku": "K030189",
+      "field": "article",
+      "requested": "ST260175",
+      "known": "ST260174",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-077",
+      "query": "brakon oil filter BR244783",
+      "sku": "K053350",
+      "field": "article",
+      "requested": "BR244783",
+      "known": "BR244783",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K053350"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-078",
+      "query": "brakon oil filter BR244784",
+      "sku": "K053350",
+      "field": "article",
+      "requested": "BR244784",
+      "known": "BR244783",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-079",
+      "query": "vimar oil filter VI-765674",
+      "sku": "K006660",
+      "field": "article",
+      "requested": "VI765674",
+      "known": "VI765674",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K006660"
+        ],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K006660"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-080",
+      "query": "vimar oil filter VI-765675",
+      "sku": "K006660",
+      "field": "article",
+      "requested": "VI765675",
+      "known": "VI765674",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-081",
+      "query": "rotex brake pads Terra7",
+      "sku": "K009552",
+      "field": "compat",
+      "requested": "TERRA7",
+      "known": "TERRA7",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K010369",
+          "K012085",
+          "K012729",
+          "K017159",
+          "K018985",
+          "K019378",
+          "K021970",
+          "K026737",
+          "K036929",
+          "K038770",
+          "K047438",
+          "K053234",
+          "K055351",
+          "K055886",
+          "K060676",
+          "K074648",
+          "K085260",
+          "K086615",
+          "K088878",
+          "K095195"
+        ],
+        "field_flags": [
+          {
+            "sku": "K010369",
+            "title": "Rotex brake pads Terra 7 Lima 5 Kodar X",
+            "category": "Car parts and accessories",
+            "price": "32.84",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K018985",
+            "title": "Rotex brake pads Astra-K Vento II Terra 7 Solara 3",
+            "category": "Car parts and accessories",
+            "price": "22.67",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K055351",
+            "title": "Rotex brake pads Terra 7 RO-608482",
+            "category": "Other",
+            "price": "38.68",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K060676",
+            "title": "Rotex pads front Terra 7 Lima 5 Vento II RO-271646",
+            "category": "Other",
+            "price": "43.92",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K085260",
+            "title": "Rotex brake pads Terra 7 rear RO-494884",
+            "category": "Other",
+            "price": "92.69",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K088878",
+            "title": "Rotex brake linings Astra-K Kodar X Lima 5 Terra 7 RO-609572",
+            "category": "Car parts and accessories",
+            "price": "70.05",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K012085",
+          "K012729",
+          "K017159",
+          "K019378",
+          "K021970",
+          "K026737",
+          "K036929",
+          "K038770",
+          "K047438",
+          "K053234",
+          "K055886",
+          "K074648",
+          "K086615",
+          "K095195",
+          "K009552",
+          "K015952",
+          "K025431",
+          "K027954",
+          "K036241",
+          "K048149"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-082",
+      "query": "rotex brake pads VentoII",
+      "sku": "K009552",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "TERRA7",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002486",
+          "K009176",
+          "K009622",
+          "K011345",
+          "K011635",
+          "K013696",
+          "K018985",
+          "K020153",
+          "K032633",
+          "K033375",
+          "K040423",
+          "K041233",
+          "K042109",
+          "K048544",
+          "K049719",
+          "K051801",
+          "K055804",
+          "K060676",
+          "K076936",
+          "K005498"
+        ],
+        "field_flags": [
+          {
+            "sku": "K002486",
+            "title": "Rotex brake pads Vento II",
+            "category": "Other",
+            "price": "54.25",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009176",
+            "title": "Rotex brake pads Vento II front",
+            "category": "Other",
+            "price": "74.57",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009622",
+            "title": "Rotex brake pads Lima 5 Astra-K Solara 3 Vento II RO-181391",
+            "category": "Car parts and accessories",
+            "price": "70.25",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K011345",
+            "title": "Rotex brake pads Kodar X Astra-K Vento II RO-419234",
+            "category": "Car parts and accessories",
+            "price": "95.55",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K018985",
+            "title": "Rotex brake pads Astra-K Vento II Terra 7 Solara 3",
+            "category": "Car parts and accessories",
+            "price": "22.67",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K042109",
+            "title": "Rotex brake pads Vento II rear RO-189012",
+            "category": "Other",
+            "price": "84.22",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K049719",
+            "title": "Rotex brake pads Astra-K Vento II",
+            "category": "Car parts and accessories",
+            "price": "33.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K051801",
+            "title": "Rotex brake pads Lima 5 Vento II RO-253653",
+            "category": "Car parts and accessories",
+            "price": "24.33",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K060676",
+            "title": "Rotex pads front Terra 7 Lima 5 Vento II RO-271646",
+            "category": "Other",
+            "price": "43.92",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005498",
+            "title": "Rotex brake pads",
+            "category": "Other",
+            "price": "41.44",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K011635",
+          "K013696",
+          "K020153",
+          "K032633",
+          "K033375",
+          "K040423",
+          "K041233",
+          "K048544",
+          "K055804",
+          "K076936",
+          "K005518",
+          "K023099",
+          "K035118",
+          "K035232",
+          "K049205",
+          "K050847",
+          "K052674",
+          "K060073",
+          "K061241",
+          "K065151"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-083",
+      "query": "stelo brake pads Vento II",
+      "sku": "K075379",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "VENTOII",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002329",
+          "K005829",
+          "K006588",
+          "K009721",
+          "K037503",
+          "K039602",
+          "K039879",
+          "K051725",
+          "K053560",
+          "K064141",
+          "K067589",
+          "K070582",
+          "K072242",
+          "K075379",
+          "K076145",
+          "K079686",
+          "K081155",
+          "K086971",
+          "K096895",
+          "K003935"
+        ],
+        "field_flags": [
+          {
+            "sku": "K005829",
+            "title": "Stelo brake pads Kodar X Terra 7 Astra-K Lima 5 Vento II",
+            "category": "Car parts and accessories",
+            "price": "61.44",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K006588",
+            "title": "Stelo brake pads Terra 7 Solara 3 Vento II",
+            "category": "Car parts and accessories",
+            "price": "58.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009721",
+            "title": "Stelo brake pads Solara 3 Astra-K Vento II ST-739989",
+            "category": "Car parts and accessories",
+            "price": "130.08",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K039879",
+            "title": "Stelo pads front Vento II front",
+            "category": "Other",
+            "price": "73.68",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K072242",
+            "title": "Stelo brake pads Vento II Kodar X Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "114.93",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K076145",
+            "title": "Stelo pads front Vento II rear ST-140575",
+            "category": "Other",
+            "price": "71.81",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K079686",
+            "title": "Stelo brake pads Lima 5 Vento II Solara 3 ST-294716",
+            "category": "Car parts and accessories",
+            "price": "14.66",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002329",
+          "K037503",
+          "K039602",
+          "K051725",
+          "K053560",
+          "K064141",
+          "K067589",
+          "K070582",
+          "K075379",
+          "K081155",
+          "K086971",
+          "K096895",
+          "K003935",
+          "K010153",
+          "K011363",
+          "K012160",
+          "K017041",
+          "K023435",
+          "K023756",
+          "K027531"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-084",
+      "query": "stelo brake pads Astra-K",
+      "sku": "K075379",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "VENTOII",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000135",
+          "K004520",
+          "K005829",
+          "K006229",
+          "K006354",
+          "K008588",
+          "K009721",
+          "K021840",
+          "K027037",
+          "K029693",
+          "K037897",
+          "K050431",
+          "K061945",
+          "K065588",
+          "K073580",
+          "K076352",
+          "K079757",
+          "K087349",
+          "K089954",
+          "K095595"
+        ],
+        "field_flags": [
+          {
+            "sku": "K004520",
+            "title": "Stelo pads front Astra-K Solara 3 Kodar X",
+            "category": "Car parts and accessories",
+            "price": "41.5",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005829",
+            "title": "Stelo brake pads Kodar X Terra 7 Astra-K Lima 5 Vento II",
+            "category": "Car parts and accessories",
+            "price": "61.44",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009721",
+            "title": "Stelo brake pads Solara 3 Astra-K Vento II ST-739989",
+            "category": "Car parts and accessories",
+            "price": "130.08",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K050431",
+            "title": "Stelo pads front Astra-K",
+            "category": "Other",
+            "price": "177.81",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K087349",
+            "title": "Stelo brake pads Astra-K ST-219628",
+            "category": "Other",
+            "price": "34.01",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K089954",
+            "title": "Stelo brake pads Astra-K Kodar X Terra 7",
+            "category": "Car parts and accessories",
+            "price": "146.75",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095595",
+            "title": "Stelo brake pads Lima 5 Astra-K Terra 7 Solara 3",
+            "category": "Other",
+            "price": "59.35",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000135",
+          "K006229",
+          "K006354",
+          "K008588",
+          "K021840",
+          "K027037",
+          "K029693",
+          "K037897",
+          "K061945",
+          "K065588",
+          "K073580",
+          "K076352",
+          "K079757",
+          "K000863",
+          "K012215",
+          "K012553",
+          "K014628",
+          "K016883",
+          "K017675",
+          "K021147"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-085",
+      "query": "oxel brake pads Lima5",
+      "sku": "K056841",
+      "field": "compat",
+      "requested": "LIMA5",
+      "known": "LIMA5",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003823",
+          "K007979",
+          "K008490",
+          "K009326",
+          "K010431",
+          "K015102",
+          "K021532",
+          "K036467",
+          "K040707",
+          "K043514",
+          "K054760",
+          "K077998",
+          "K078968",
+          "K085784",
+          "K086289",
+          "K097772",
+          "K097782",
+          "K003939",
+          "K003960",
+          "K009095"
+        ],
+        "field_flags": [
+          {
+            "sku": "K007979",
+            "title": "Oxel brake pads front Vento II Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "44.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K008490",
+            "title": "Oxel brake pads Lima 5 Astra-K Kodar X Solara 3 OX-243046",
+            "category": "Car parts and accessories",
+            "price": "62.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K015102",
+            "title": "Oxel pads front Lima 5",
+            "category": "Other",
+            "price": "62.04",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021532",
+            "title": "Oxel pads front Lima 5 Vento II Terra 7 Solara 3 OX-780685",
+            "category": "Other",
+            "price": "72.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078968",
+            "title": "Oxel brake pads Solara 3 Lima 5 Astra-K Vento II Kodar X",
+            "category": "Car parts and accessories",
+            "price": "92.12",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003823",
+          "K009326",
+          "K010431",
+          "K036467",
+          "K040707",
+          "K043514",
+          "K054760",
+          "K077998",
+          "K085784",
+          "K086289",
+          "K097772",
+          "K097782",
+          "K003939",
+          "K003960",
+          "K009095",
+          "K009459",
+          "K010667",
+          "K027594",
+          "K035685",
+          "K035981"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-086",
+      "query": "oxel brake pads Solara3",
+      "sku": "K056841",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "LIMA5",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002364",
+          "K008490",
+          "K010162",
+          "K011330",
+          "K014071",
+          "K019975",
+          "K020793",
+          "K021532",
+          "K025252",
+          "K027069",
+          "K030916",
+          "K031221",
+          "K037711",
+          "K040505",
+          "K043518",
+          "K049086",
+          "K068361",
+          "K068500",
+          "K070458",
+          "K074646"
+        ],
+        "field_flags": [
+          {
+            "sku": "K008490",
+            "title": "Oxel brake pads Lima 5 Astra-K Kodar X Solara 3 OX-243046",
+            "category": "Car parts and accessories",
+            "price": "62.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K011330",
+            "title": "Oxel brake pads Kodar X Solara 3",
+            "category": "Car parts and accessories",
+            "price": "54.3",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021532",
+            "title": "Oxel pads front Lima 5 Vento II Terra 7 Solara 3 OX-780685",
+            "category": "Other",
+            "price": "72.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070458",
+            "title": "Oxel brake pads Vento II Solara 3 Astra-K",
+            "category": "Car parts and accessories",
+            "price": "30.41",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002364",
+          "K010162",
+          "K014071",
+          "K019975",
+          "K020793",
+          "K025252",
+          "K027069",
+          "K030916",
+          "K031221",
+          "K037711",
+          "K040505",
+          "K043518",
+          "K049086",
+          "K068361",
+          "K068500",
+          "K074646",
+          "K075400",
+          "K087302",
+          "K088359",
+          "K097103"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-087",
+      "query": "vimar brake pads Astra-K",
+      "sku": "K058744",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "ASTRAK",
+      "source": "listing title",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K000752",
+          "K005288",
+          "K008681",
+          "K011384",
+          "K024474",
+          "K033709",
+          "K036206",
+          "K042003",
+          "K050238",
+          "K051814",
+          "K053857",
+          "K055829",
+          "K058744",
+          "K065161",
+          "K085867",
+          "K088170",
+          "K089346",
+          "K090640",
+          "K001488",
+          "K004307"
+        ],
+        "field_flags": [
+          {
+            "sku": "K005288",
+            "title": "Vimar brake pads Astra-K front Kodar X Vento II Terra 7",
+            "category": "Car parts and accessories",
+            "price": "68.95",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K024474",
+            "title": "Vimar pads front Vento II Terra 7 Astra-K Lima 5",
+            "category": "Car parts and accessories",
+            "price": "94.88",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K033709",
+            "title": "Vimar brake pads Astra-K VI-908482",
+            "category": "Other",
+            "price": "42.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K051814",
+            "title": "Vimar brake pads Terra 7 Solara 3 Astra-K",
+            "category": "Other",
+            "price": "104.94",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K055829",
+            "title": "Vimar brake pads Astra-K",
+            "category": "Other",
+            "price": "99.46",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K065161",
+            "title": "Vimar brake pads Kodar X Terra 7 Solara 3 Astra-K VI-272519",
+            "category": "Car parts and accessories",
+            "price": "30.91",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K088170",
+            "title": "Vimar brake pads Astra-K Solara 3 Vento II Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "35.45",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K001488",
+            "title": "Vimar brake pads Terra 7 Lima 5 Vento II VI-114446",
+            "category": "Car parts and accessories",
+            "price": "34.45",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K000752",
+          "K008681",
+          "K011384",
+          "K036206",
+          "K042003",
+          "K050238",
+          "K053857",
+          "K058744",
+          "K085867",
+          "K089346",
+          "K090640",
+          "K004307",
+          "K005127",
+          "K005248",
+          "K019947",
+          "K027729",
+          "K040205",
+          "K042678",
+          "K042983",
+          "K049469"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-088",
+      "query": "vimar brake pads Kodar X",
+      "sku": "K058744",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "ASTRAK",
+      "source": "listing title",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002962",
+          "K005108",
+          "K005288",
+          "K005490",
+          "K010952",
+          "K012677",
+          "K014101",
+          "K016798",
+          "K023209",
+          "K034334",
+          "K036127",
+          "K036317",
+          "K038037",
+          "K041338",
+          "K042395",
+          "K046707",
+          "K047063",
+          "K049852",
+          "K060042",
+          "K063336"
+        ],
+        "field_flags": [
+          {
+            "sku": "K005288",
+            "title": "Vimar brake pads Astra-K front Kodar X Vento II Terra 7",
+            "category": "Car parts and accessories",
+            "price": "68.95",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K012677",
+            "title": "Vimar brake pads Kodar X Solara 3",
+            "category": "Car parts and accessories",
+            "price": "140.82",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K034334",
+            "title": "Vimar brake pads Kodar X rear",
+            "category": "Other",
+            "price": "25.6",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K038037",
+            "title": "Vimar pads front Kodar X VI-664782",
+            "category": "Other",
+            "price": "85.38",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K063336",
+            "title": "Vimar pads front Lima 5 Solara 3 Kodar X Vento II VI-802755",
+            "category": "Car parts and accessories",
+            "price": "23.09",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K002962",
+          "K005108",
+          "K005490",
+          "K010952",
+          "K014101",
+          "K016798",
+          "K023209",
+          "K036127",
+          "K036317",
+          "K041338",
+          "K042395",
+          "K046707",
+          "K047063",
+          "K049852",
+          "K060042",
+          "K068903",
+          "K070508",
+          "K073973",
+          "K079579",
+          "K089014"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-089",
+      "query": "oxel brake pads VentoII",
+      "sku": "K086895",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "VENTOII",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K004509",
+          "K005676",
+          "K007194",
+          "K007979",
+          "K011607",
+          "K016424",
+          "K017303",
+          "K021532",
+          "K026647",
+          "K035314",
+          "K056612",
+          "K070458",
+          "K077844",
+          "K078968",
+          "K080437",
+          "K086895",
+          "K093006",
+          "K095878",
+          "K096808",
+          "K096826"
+        ],
+        "field_flags": [
+          {
+            "sku": "K005676",
+            "title": "Oxel pads front Vento II rear",
+            "category": "Other",
+            "price": "51.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007194",
+            "title": "Oxel brake pads Vento II Kodar X OX-967498",
+            "category": "Car parts and accessories",
+            "price": "13.23",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007979",
+            "title": "Oxel brake pads front Vento II Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "44.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021532",
+            "title": "Oxel pads front Lima 5 Vento II Terra 7 Solara 3 OX-780685",
+            "category": "Other",
+            "price": "72.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070458",
+            "title": "Oxel brake pads Vento II Solara 3 Astra-K",
+            "category": "Car parts and accessories",
+            "price": "30.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078968",
+            "title": "Oxel brake pads Solara 3 Lima 5 Astra-K Vento II Kodar X",
+            "category": "Car parts and accessories",
+            "price": "92.12",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095878",
+            "title": "Oxel brake pads Vento II Kodar X Solara 3 Astra-K OX-863214",
+            "category": "Car parts and accessories",
+            "price": "15.01",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K096808",
+            "title": "Oxel brake pads Vento II Kodar X Astra-K Solara 3 OX-343073",
+            "category": "Car parts and accessories",
+            "price": "62.2",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K004509",
+          "K011607",
+          "K016424",
+          "K017303",
+          "K026647",
+          "K035314",
+          "K056612",
+          "K077844",
+          "K080437",
+          "K086895",
+          "K093006",
+          "K096826",
+          "K007958",
+          "K012869",
+          "K019230",
+          "K021624",
+          "K024091",
+          "K024346",
+          "K028394",
+          "K028932"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-090",
+      "query": "oxel brake pads AstraK",
+      "sku": "K086895",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "VENTOII",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [],
+        "field_flags": []
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K009953",
+          "K012001",
+          "K013103",
+          "K014625",
+          "K015203",
+          "K018836",
+          "K019567",
+          "K020077",
+          "K020854",
+          "K021591",
+          "K021975",
+          "K022465",
+          "K027359",
+          "K028874",
+          "K031200",
+          "K039295",
+          "K039544",
+          "K041524",
+          "K042234",
+          "K043213"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-091",
+      "query": "oxel brake pads Terra 7",
+      "sku": "K012465",
+      "field": "compat",
+      "requested": "TERRA7",
+      "known": "TERRA7",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002476",
+          "K005955",
+          "K007979",
+          "K012465",
+          "K021532",
+          "K023982",
+          "K026073",
+          "K026881",
+          "K030895",
+          "K033497",
+          "K041171",
+          "K042272",
+          "K046921",
+          "K047114",
+          "K047855",
+          "K071864",
+          "K075806",
+          "K089486",
+          "K090053",
+          "K093092"
+        ],
+        "field_flags": [
+          {
+            "sku": "K007979",
+            "title": "Oxel brake pads front Vento II Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "44.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021532",
+            "title": "Oxel pads front Lima 5 Vento II Terra 7 Solara 3 OX-780685",
+            "category": "Other",
+            "price": "72.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K026073",
+            "title": "Oxel brake pads Terra 7 OX-674413",
+            "category": "Other",
+            "price": "39.95",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002476",
+          "K005955",
+          "K012465",
+          "K023982",
+          "K026881",
+          "K030895",
+          "K033497",
+          "K041171",
+          "K042272",
+          "K046921",
+          "K047114",
+          "K047855",
+          "K071864",
+          "K075806",
+          "K089486",
+          "K090053",
+          "K093092",
+          "K094876",
+          "K097092",
+          "K003634"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-092",
+      "query": "oxel brake pads Vento II",
+      "sku": "K012465",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "TERRA7",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004509",
+          "K005676",
+          "K007194",
+          "K007979",
+          "K011607",
+          "K016424",
+          "K017303",
+          "K021532",
+          "K026647",
+          "K035314",
+          "K056612",
+          "K070458",
+          "K077844",
+          "K078968",
+          "K080437",
+          "K086895",
+          "K093006",
+          "K095878",
+          "K096808",
+          "K096826"
+        ],
+        "field_flags": [
+          {
+            "sku": "K005676",
+            "title": "Oxel pads front Vento II rear",
+            "category": "Other",
+            "price": "51.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007194",
+            "title": "Oxel brake pads Vento II Kodar X OX-967498",
+            "category": "Car parts and accessories",
+            "price": "13.23",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007979",
+            "title": "Oxel brake pads front Vento II Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "44.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K021532",
+            "title": "Oxel pads front Lima 5 Vento II Terra 7 Solara 3 OX-780685",
+            "category": "Other",
+            "price": "72.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070458",
+            "title": "Oxel brake pads Vento II Solara 3 Astra-K",
+            "category": "Car parts and accessories",
+            "price": "30.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078968",
+            "title": "Oxel brake pads Solara 3 Lima 5 Astra-K Vento II Kodar X",
+            "category": "Car parts and accessories",
+            "price": "92.12",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095878",
+            "title": "Oxel brake pads Vento II Kodar X Solara 3 Astra-K OX-863214",
+            "category": "Car parts and accessories",
+            "price": "15.01",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K096808",
+            "title": "Oxel brake pads Vento II Kodar X Astra-K Solara 3 OX-343073",
+            "category": "Car parts and accessories",
+            "price": "62.2",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K004509",
+          "K011607",
+          "K016424",
+          "K017303",
+          "K026647",
+          "K035314",
+          "K056612",
+          "K077844",
+          "K080437",
+          "K086895",
+          "K093006",
+          "K096826",
+          "K007958",
+          "K012869",
+          "K019230",
+          "K021624",
+          "K024091",
+          "K024346",
+          "K028394",
+          "K028932"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-093",
+      "query": "vimar brake pads Terra7",
+      "sku": "K095038",
+      "field": "compat",
+      "requested": "TERRA7",
+      "known": "TERRA7",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001488",
+          "K002561",
+          "K005288",
+          "K013229",
+          "K013820",
+          "K015789",
+          "K019514",
+          "K024474",
+          "K024912",
+          "K025065",
+          "K027358",
+          "K030808",
+          "K031587",
+          "K036369",
+          "K042480",
+          "K046027",
+          "K051814",
+          "K052188",
+          "K056823",
+          "K058298"
+        ],
+        "field_flags": [
+          {
+            "sku": "K001488",
+            "title": "Vimar brake pads Terra 7 Lima 5 Vento II VI-114446",
+            "category": "Car parts and accessories",
+            "price": "34.45",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005288",
+            "title": "Vimar brake pads Astra-K front Kodar X Vento II Terra 7",
+            "category": "Car parts and accessories",
+            "price": "68.95",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K013820",
+            "title": "Vimar brake pads Terra 7 VI-204854",
+            "category": "Other",
+            "price": "47.72",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K019514",
+            "title": "Vimar brake pads Solara 3 Terra 7 Vento II",
+            "category": "Other",
+            "price": "41.13",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K024474",
+            "title": "Vimar pads front Vento II Terra 7 Astra-K Lima 5",
+            "category": "Car parts and accessories",
+            "price": "94.88",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K025065",
+            "title": "Vimar brake pads Terra 7 front",
+            "category": "Other",
+            "price": "46.97",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K027358",
+            "title": "Vimar pads front Terra 7 front",
+            "category": "Other",
+            "price": "0.0",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K051814",
+            "title": "Vimar brake pads Terra 7 Solara 3 Astra-K",
+            "category": "Other",
+            "price": "104.94",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K056823",
+            "title": "Vimar brake pads Terra 7 Lima 5 VI-531401",
+            "category": "Other",
+            "price": "44.0",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K002561",
+          "K013229",
+          "K015789",
+          "K024912",
+          "K030808",
+          "K031587",
+          "K036369",
+          "K042480",
+          "K046027",
+          "K052188",
+          "K058298",
+          "K076176",
+          "K080177",
+          "K091571",
+          "K095038",
+          "K096979",
+          "K001895",
+          "K009139",
+          "K010099",
+          "K022303"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-094",
+      "query": "vimar brake pads VentoII",
+      "sku": "K095038",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "TERRA7",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000208",
+          "K001488",
+          "K004372",
+          "K005288",
+          "K018318",
+          "K018705",
+          "K019514",
+          "K021592",
+          "K022000",
+          "K024012",
+          "K024474",
+          "K030162",
+          "K061852",
+          "K063336",
+          "K064247",
+          "K071522",
+          "K076615",
+          "K077341",
+          "K077557",
+          "K082515"
+        ],
+        "field_flags": [
+          {
+            "sku": "K001488",
+            "title": "Vimar brake pads Terra 7 Lima 5 Vento II VI-114446",
+            "category": "Car parts and accessories",
+            "price": "34.45",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K004372",
+            "title": "Vimar pads front Lima 5 Vento II VI-419853",
+            "category": "Car parts and accessories",
+            "price": "144.56",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005288",
+            "title": "Vimar brake pads Astra-K front Kodar X Vento II Terra 7",
+            "category": "Car parts and accessories",
+            "price": "68.95",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K019514",
+            "title": "Vimar brake pads Solara 3 Terra 7 Vento II",
+            "category": "Other",
+            "price": "41.13",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K024474",
+            "title": "Vimar pads front Vento II Terra 7 Astra-K Lima 5",
+            "category": "Car parts and accessories",
+            "price": "94.88",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K063336",
+            "title": "Vimar pads front Lima 5 Solara 3 Kodar X Vento II VI-802755",
+            "category": "Car parts and accessories",
+            "price": "23.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K064247",
+            "title": "Vimar pads front Kodar X Vento II Solara 3 VI-231384",
+            "category": "Car parts and accessories",
+            "price": "26.93",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K077557",
+            "title": "Vimar brake pads Vento II Solara 3",
+            "category": "Car parts and accessories",
+            "price": "112.25",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000208",
+          "K018318",
+          "K018705",
+          "K021592",
+          "K022000",
+          "K024012",
+          "K030162",
+          "K061852",
+          "K071522",
+          "K076615",
+          "K077341",
+          "K082515",
+          "K000238",
+          "K010207",
+          "K012827",
+          "K015799",
+          "K022449",
+          "K029756",
+          "K042634",
+          "K056058"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-095",
+      "query": "stelo brake pads Lima 5",
+      "sku": "K091994",
+      "field": "compat",
+      "requested": "LIMA5",
+      "known": "LIMA5",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K003198",
+          "K003496",
+          "K005035",
+          "K005829",
+          "K012329",
+          "K016558",
+          "K033354",
+          "K042719",
+          "K045855",
+          "K051409",
+          "K064895",
+          "K071620",
+          "K072242",
+          "K076935",
+          "K079686",
+          "K095595",
+          "K096206",
+          "K003117",
+          "K004031",
+          "K006588"
+        ],
+        "field_flags": [
+          {
+            "sku": "K003198",
+            "title": "Stelo brake pads Lima 5 rear Terra 7 Solara 3",
+            "category": "Car parts and accessories",
+            "price": "68.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K003496",
+            "title": "Stelo brake pads Solara 3 rear Lima 5 Terra 7",
+            "category": "Car parts and accessories",
+            "price": "98.93",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K005829",
+            "title": "Stelo brake pads Kodar X Terra 7 Astra-K Lima 5 Vento II",
+            "category": "Car parts and accessories",
+            "price": "61.44",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K064895",
+            "title": "Stelo pads front Lima 5 Kodar X ST-882339",
+            "category": "Car parts and accessories",
+            "price": "46.42",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K072242",
+            "title": "Stelo brake pads Vento II Kodar X Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "114.93",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K079686",
+            "title": "Stelo brake pads Lima 5 Vento II Solara 3 ST-294716",
+            "category": "Car parts and accessories",
+            "price": "14.66",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095595",
+            "title": "Stelo brake pads Lima 5 Astra-K Terra 7 Solara 3",
+            "category": "Other",
+            "price": "59.35",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K006588",
+            "title": "Stelo brake pads Terra 7 Solara 3 Vento II",
+            "category": "Car parts and accessories",
+            "price": "58.2",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K005035",
+          "K012329",
+          "K016558",
+          "K033354",
+          "K042719",
+          "K045855",
+          "K051409",
+          "K071620",
+          "K076935",
+          "K096206",
+          "K003117",
+          "K004031",
+          "K008600",
+          "K009963",
+          "K012967",
+          "K016285",
+          "K042236",
+          "K045852",
+          "K052860",
+          "K053756"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-096",
+      "query": "stelo brake pads Solara 3",
+      "sku": "K091994",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "LIMA5",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000990",
+          "K003198",
+          "K003496",
+          "K004520",
+          "K006588",
+          "K009721",
+          "K015462",
+          "K020101",
+          "K025237",
+          "K034897",
+          "K038119",
+          "K042370",
+          "K054444",
+          "K057079",
+          "K077068",
+          "K079686",
+          "K088536",
+          "K089730",
+          "K091170",
+          "K095595"
+        ],
+        "field_flags": [
+          {
+            "sku": "K003198",
+            "title": "Stelo brake pads Lima 5 rear Terra 7 Solara 3",
+            "category": "Car parts and accessories",
+            "price": "68.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K003496",
+            "title": "Stelo brake pads Solara 3 rear Lima 5 Terra 7",
+            "category": "Car parts and accessories",
+            "price": "98.93",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K004520",
+            "title": "Stelo pads front Astra-K Solara 3 Kodar X",
+            "category": "Car parts and accessories",
+            "price": "41.5",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K006588",
+            "title": "Stelo brake pads Terra 7 Solara 3 Vento II",
+            "category": "Car parts and accessories",
+            "price": "58.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K009721",
+            "title": "Stelo brake pads Solara 3 Astra-K Vento II ST-739989",
+            "category": "Car parts and accessories",
+            "price": "130.08",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K054444",
+            "title": "Stelo pads front Solara 3 front ST-596968",
+            "category": "Other",
+            "price": "61.1",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K079686",
+            "title": "Stelo brake pads Lima 5 Vento II Solara 3 ST-294716",
+            "category": "Car parts and accessories",
+            "price": "14.66",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095595",
+            "title": "Stelo brake pads Lima 5 Astra-K Terra 7 Solara 3",
+            "category": "Other",
+            "price": "59.35",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K000990",
+          "K015462",
+          "K020101",
+          "K025237",
+          "K034897",
+          "K038119",
+          "K042370",
+          "K057079",
+          "K077068",
+          "K088536",
+          "K089730",
+          "K091170",
+          "K008870",
+          "K017217",
+          "K023148",
+          "K048644",
+          "K051465",
+          "K054568",
+          "K054742",
+          "K058376"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-097",
+      "query": "garda brake pads Solara3",
+      "sku": "K062557",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "SOLARA3",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K011831",
+          "K024263",
+          "K026203",
+          "K043479",
+          "K047197",
+          "K059464",
+          "K065866",
+          "K069248",
+          "K076003",
+          "K081375",
+          "K082143",
+          "K088211",
+          "K091427",
+          "K000247",
+          "K009252",
+          "K015118",
+          "K016745",
+          "K024543",
+          "K024671",
+          "K028675"
+        ],
+        "field_flags": [
+          {
+            "sku": "K026203",
+            "title": "Garda brake pads Solara 3 front",
+            "category": "Other",
+            "price": "81.26",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K059464",
+            "title": "Garda pads front Kodar X Solara 3 Terra 7 GA-621524",
+            "category": "Car parts and accessories",
+            "price": "54.89",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K069248",
+            "title": "Garda brake pads Solara 3 Lima 5 Vento II",
+            "category": "Car parts and accessories",
+            "price": "130.87",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K076003",
+            "title": "Garda brake pads Lima 5 Solara 3 Astra-K",
+            "category": "Car parts and accessories",
+            "price": "103.94",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K081375",
+            "title": "Garda pads front front Terra 7 Astra-K Lima 5 Solara 3 GA-406721",
+            "category": "Car parts and accessories",
+            "price": "77.13",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K082143",
+            "title": "Garda brake pads Terra 7 Vento II Kodar X Solara 3",
+            "category": "Car parts and accessories",
+            "price": "109.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K091427",
+            "title": "Garda brake pads Solara 3 rear",
+            "category": "Other",
+            "price": "28.5",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K011831",
+          "K024263",
+          "K043479",
+          "K047197",
+          "K065866",
+          "K088211",
+          "K000247",
+          "K009252",
+          "K015118",
+          "K016745",
+          "K024543",
+          "K024671",
+          "K028675",
+          "K031868",
+          "K038125",
+          "K039724",
+          "K043626",
+          "K046046",
+          "K046227",
+          "K054273"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-098",
+      "query": "garda brake pads Terra7",
+      "sku": "K062557",
+      "field": "compat",
+      "requested": "TERRA7",
+      "known": "SOLARA3",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001643",
+          "K005381",
+          "K009307",
+          "K019030",
+          "K023391",
+          "K024878",
+          "K032448",
+          "K043952",
+          "K044419",
+          "K059221",
+          "K059464",
+          "K067533",
+          "K079164",
+          "K081375",
+          "K082143",
+          "K089061",
+          "K095544",
+          "K097435",
+          "K008470",
+          "K008890"
+        ],
+        "field_flags": [
+          {
+            "sku": "K043952",
+            "title": "Garda brake pads Terra 7 Astra-K Lima 5 Kodar X GA-166384",
+            "category": "Car parts and accessories",
+            "price": "62.78",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K059221",
+            "title": "Garda brake pads Terra 7 rear GA-241597",
+            "category": "Other",
+            "price": "64.53",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K059464",
+            "title": "Garda pads front Kodar X Solara 3 Terra 7 GA-621524",
+            "category": "Car parts and accessories",
+            "price": "54.89",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K079164",
+            "title": "Garda brake pads Terra 7 Astra-K",
+            "category": "Car parts and accessories",
+            "price": "33.39",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K081375",
+            "title": "Garda pads front front Terra 7 Astra-K Lima 5 Solara 3 GA-406721",
+            "category": "Car parts and accessories",
+            "price": "77.13",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K082143",
+            "title": "Garda brake pads Terra 7 Vento II Kodar X Solara 3",
+            "category": "Car parts and accessories",
+            "price": "109.76",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095544",
+            "title": "Garda brake pads Terra 7 Lima 5 Vento II GA-513654",
+            "category": "Car parts and accessories",
+            "price": "107.83",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K097435",
+            "title": "Garda brake pads Terra 7 Lima 5 Astra-K",
+            "category": "Other",
+            "price": "63.26",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K001643",
+          "K005381",
+          "K009307",
+          "K019030",
+          "K023391",
+          "K024878",
+          "K032448",
+          "K044419",
+          "K067533",
+          "K089061",
+          "K008470",
+          "K008890",
+          "K009503",
+          "K017858",
+          "K017948",
+          "K025169",
+          "K025538",
+          "K030546",
+          "K031469",
+          "K036891"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-099",
+      "query": "oxel brake pads Astra-K",
+      "sku": "K081763",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "ASTRAK",
+      "source": "listing attribute",
+      "expected_offer": true,
+      "baseline": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K008490",
+          "K015203",
+          "K018836",
+          "K019567",
+          "K020077",
+          "K028874",
+          "K041524",
+          "K043213",
+          "K063453",
+          "K068755",
+          "K070458",
+          "K078968",
+          "K081763",
+          "K095878",
+          "K096808",
+          "K007540",
+          "K009953",
+          "K012001",
+          "K013103",
+          "K014625"
+        ],
+        "field_flags": [
+          {
+            "sku": "K008490",
+            "title": "Oxel brake pads Lima 5 Astra-K Kodar X Solara 3 OX-243046",
+            "category": "Car parts and accessories",
+            "price": "62.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K070458",
+            "title": "Oxel brake pads Vento II Solara 3 Astra-K",
+            "category": "Car parts and accessories",
+            "price": "30.41",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078968",
+            "title": "Oxel brake pads Solara 3 Lima 5 Astra-K Vento II Kodar X",
+            "category": "Car parts and accessories",
+            "price": "92.12",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095878",
+            "title": "Oxel brake pads Vento II Kodar X Solara 3 Astra-K OX-863214",
+            "category": "Car parts and accessories",
+            "price": "15.01",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K096808",
+            "title": "Oxel brake pads Vento II Kodar X Astra-K Solara 3 OX-343073",
+            "category": "Car parts and accessories",
+            "price": "62.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007540",
+            "title": "Oxel brake pads rear OX-175685",
+            "category": "Other",
+            "price": "75.39",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": true,
+        "returned_skus": [
+          "K015203",
+          "K018836",
+          "K019567",
+          "K020077",
+          "K028874",
+          "K041524",
+          "K043213",
+          "K063453",
+          "K068755",
+          "K081763",
+          "K009953",
+          "K012001",
+          "K013103",
+          "K014625",
+          "K020854",
+          "K021591",
+          "K021975",
+          "K022465",
+          "K027359",
+          "K031200"
+        ],
+        "field_flags": []
+      }
+    },
+    {
+      "id": "final-100",
+      "query": "oxel brake pads Kodar X",
+      "sku": "K081763",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "ASTRAK",
+      "source": "listing attribute",
+      "expected_offer": false,
+      "baseline": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K005622",
+          "K007194",
+          "K008490",
+          "K009031",
+          "K011330",
+          "K022513",
+          "K040203",
+          "K044884",
+          "K051543",
+          "K065028",
+          "K075096",
+          "K078968",
+          "K091473",
+          "K095878",
+          "K096808",
+          "K001781",
+          "K007979",
+          "K013250",
+          "K018776",
+          "K019562"
+        ],
+        "field_flags": [
+          {
+            "sku": "K007194",
+            "title": "Oxel brake pads Vento II Kodar X OX-967498",
+            "category": "Car parts and accessories",
+            "price": "13.23",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K008490",
+            "title": "Oxel brake pads Lima 5 Astra-K Kodar X Solara 3 OX-243046",
+            "category": "Car parts and accessories",
+            "price": "62.63",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K011330",
+            "title": "Oxel brake pads Kodar X Solara 3",
+            "category": "Car parts and accessories",
+            "price": "54.3",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K051543",
+            "title": "Oxel brake pads Kodar X OX-852758",
+            "category": "Other",
+            "price": "78.61",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K078968",
+            "title": "Oxel brake pads Solara 3 Lima 5 Astra-K Vento II Kodar X",
+            "category": "Car parts and accessories",
+            "price": "92.12",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K095878",
+            "title": "Oxel brake pads Vento II Kodar X Solara 3 Astra-K OX-863214",
+            "category": "Car parts and accessories",
+            "price": "15.01",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K096808",
+            "title": "Oxel brake pads Vento II Kodar X Astra-K Solara 3 OX-343073",
+            "category": "Car parts and accessories",
+            "price": "62.2",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K007979",
+            "title": "Oxel brake pads front Vento II Terra 7 Lima 5",
+            "category": "Car parts and accessories",
+            "price": "44.09",
+            "evidence": [],
+            "recovered": false
+          },
+          {
+            "sku": "K019562",
+            "title": "Oxel brake pads front OX-789337",
+            "category": "Other",
+            "price": "115.57",
+            "evidence": [],
+            "recovered": false
+          }
+        ]
+      },
+      "pilot": {
+        "fixed_offer_shown": false,
+        "returned_skus": [
+          "K005622",
+          "K009031",
+          "K022513",
+          "K040203",
+          "K044884",
+          "K065028",
+          "K075096",
+          "K091473",
+          "K001781",
+          "K013250",
+          "K018776",
+          "K024849",
+          "K028003",
+          "K037091",
+          "K038066",
+          "K040349",
+          "K042530",
+          "K043147",
+          "K053868",
+          "K054170"
+        ],
+        "field_flags": []
+      }
+    }
+  ]
+}

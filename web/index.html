@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6fd">
+  <title>Bazario Search</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Bazario home"><span class="brand-icon" aria-hidden="true">b.</span><span>bazario<span class="brand-dot" aria-hidden="true">.</span></span></a>
+      <div class="header-note">Search prototype</div>
+      <button type="button" class="catalog-button" id="open-reference">Reference catalog</button>
+      <button type="button" class="review-button" id="open-review"><span class="review-icon" aria-hidden="true"></span> Review queue</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">APPAREL &amp; AUTO PARTS PILOT</p>
+        <h1 id="page-title">Find the<br> exact match.</h1>
+        <p class="hero-description">Search by size, fit, SKU, or part number.</p>
+      </div>
+    </section>
+
+    <form class="search-form" id="search-form" role="search">
+      <label class="visually-hidden" for="search-input">Search the catalog</label>
+      <span class="magnifier" aria-hidden="true"></span>
+      <input id="search-input" name="query" type="search" placeholder="Try a brand or SKU" maxlength="180" required autocomplete="off" spellcheck="false">
+      <button class="search-button" id="submit-search">Search</button>
+    </form>
+
+    <section class="examples" aria-labelledby="examples-title">
+      <div class="section-line">
+        <h2 id="examples-title">Try a search</h2>
+        <p id="catalog-summary"></p>
+      </div>
+      <div class="example-list" id="example-list"></div>
+    </section>
+
+    <p id="live-status" role="status" class="visually-hidden"></p>
+    <p class="request-error" id="request-error" role="alert" hidden></p>
+
+    <section class="results" id="results" aria-labelledby="results-title" hidden>
+      <div class="results-header">
+        <p class="eyebrow">SEARCH RESULTS</p>
+        <h2 id="results-title" tabindex="-1"></h2>
+      </div>
+      <div id="constraints" class="constraints" hidden></div>
+      <p class="related-notice" id="related-notice" hidden></p>
+      <p class="results-meta" id="results-meta"></p>
+      <div id="result-list" class="result-list"></div>
+      <button type="button" id="show-all" class="secondary-button" hidden></button>
+      <nav class="result-pages" aria-label="Search result pages" id="result-pages" hidden>
+        <button type="button" class="secondary-button" id="previous-page">Previous page</button>
+        <span id="page-number"></span>
+        <button type="button" class="secondary-button" id="next-page">Next page</button>
+      </nav>
+      <div id="empty-result" class="empty-result" hidden></div>
+    </section>
+
+    <footer class="footer"><span>Bazario Search &amp; Discovery</span><span>Synthetic catalog snapshot</span></footer>
+  </main>
+
+  <dialog id="reference-dialog" class="reference-dialog" aria-labelledby="reference-title">
+    <div class="dialog-header">
+      <h2 id="reference-title">Reference catalog</h2>
+      <form method="dialog"><button class="secondary-button" aria-label="Close reference catalog">Close</button></form>
+    </div>
+    <p class="dialog-note">Apparel and auto parts from public retailer listings. Each card links to its source.</p>
+    <div class="reference-filters">
+      <label><span>Find a product</span><input type="search" id="reference-query" placeholder="Try Michelin or PH7317" maxlength="100"></label>
+      <label><span>Category</span><select id="reference-category">
+        <option value="">All categories</option>
+        <option>Apparel and shoes</option>
+        <option>Car parts and accessories</option>
+      </select></label>
+    </div>
+    <p class="results-meta" id="reference-status" role="status"></p>
+    <div class="result-list" id="reference-results"></div>
+  </dialog>
+
+  <dialog id="product-dialog" aria-labelledby="product-title">
+    <div class="dialog-header">
+      <h2 id="product-title">Product details</h2>
+      <form method="dialog"><button class="secondary-button" aria-label="Close product details">Close</button></form>
+    </div>
+    <div id="product-details" aria-live="polite"></div>
+  </dialog>
+
+  <dialog id="review-dialog" aria-labelledby="review-title">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">SEARCH OPERATIONS</p>
+        <h2 id="review-title">Catalog review queue</h2>
+      </div>
+      <form method="dialog"><button class="secondary-button" aria-label="Close review queue">Close</button></form>
+    </div>
+    <p class="dialog-note">Searches awaiting catalog or search-team review on this machine.</p>
+    <div id="review-events" class="review-events" aria-live="polite"></div>
+  </dialog>
+</body>
+</html>

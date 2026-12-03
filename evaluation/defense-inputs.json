@@ -1,0 +1,3288 @@
+{
+  "version": "bazario-demo-day-final-v2",
+  "prototype_inputs": {
+    "data/catalog.csv.gz": "79cd09dd2a58d604f033f7c8dc20cd390aef86381ea8dd5c2c3e035582bb3208",
+    "data/synonyms.csv": "53afe9ccd09fbce3341b35244cc745bcfaba8f9f86583875d118dbf10bf827d0",
+    "bazario/__init__.py": "17d03d99837761808211a5673e627b1c084f59f4f931a83457edce90c9e8d631",
+    "bazario/associations.py": "c972a86492df5d61ac12b2752a3d5d8c42c0b0713210d7a411191eb494ea0693",
+    "bazario/catalog_brands.py": "65f2a5e386c7ca6365d1025066e57906749426002905900077115813175181b5",
+    "bazario/demo.py": "1146ee79975f20ef50f93a5b32b8aec2978e33aaf29f56b7cfd8ea9fa355d3ca",
+    "bazario/search.py": "c38c55860d1c51ebda9a03ae8512260949b3aa3733e36d39ec8655815bd31dff",
+    "bazario/server.py": "2ee896c28d06e5474e8cfb09617187b9e29dd555b1163aeba3085244264710b4",
+    "bazario/specifications.py": "7b5fc9a3324995db464ac308174cc5dd169b1f977fb79df78d4f85d070677631",
+    "bazario/vehicle_makes.py": "e846d0985c40f9decc82b09b51853353cab8afc6540940d23f25aec37aea6802"
+  },
+  "source_sha256": {
+    "sessions": "2359801ee022e5ba5242def98dff4eefc75ec11630d7b6b9699bc2fc85e0bed2",
+    "development": "3857d9315cad11e0658612dd3de0dfe662fd762fd637c99949bdc6c2efe90fd2",
+    "previous_holdout": "f5bc41da6b69fba5ce1876495e284c10fd0060c6023afcd5d8543a6fb6dd7c7b"
+  },
+  "period": [
+    "2026-08-16",
+    "2026-08-29"
+  ],
+  "holdout": [
+    {
+      "id": "H001",
+      "department": "Car parts and accessories",
+      "query": "stelo winter tyres 235-55/r 18",
+      "sku": "K058222",
+      "field": "tyre_size",
+      "requested": "235/55R18",
+      "known": "225/45R17",
+      "expected_offer": false,
+      "title": "Stelo winter tyres",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "tyre_size": "225/45 R17"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H002",
+      "department": "Car parts and accessories",
+      "query": "garda winter tyres 235-55/r 18",
+      "sku": "K031926",
+      "field": "tyre_size",
+      "requested": "235/55R18",
+      "known": "235/55R18",
+      "expected_offer": true,
+      "title": "Garda winter tyres IceGrip GA-343350",
+      "seller_attributes": {
+        "brand": "Garda",
+        "tyre_size": "235/55 R18",
+        "article": "GA-343350"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H003",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 235/55 R18",
+      "sku": "K015177",
+      "field": "tyre_size",
+      "requested": "235/55R18",
+      "known": "235/55R18",
+      "expected_offer": true,
+      "title": "Brakon winter tires 235/55 R18 NordTrack",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "235/55 R18",
+        "brand_line": "NordTrack",
+        "article": "BR-210752"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H004",
+      "department": "Car parts and accessories",
+      "query": "garda winter tyres 215/60 R16",
+      "sku": "K062258",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "205/55R16",
+      "expected_offer": false,
+      "title": "Garda winter tyres IceGrip GA-461028",
+      "seller_attributes": {
+        "brand": "Garda",
+        "tyre_size": "205/55 R16",
+        "brand_line": "IceGrip",
+        "article": "GA-461028"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H005",
+      "department": "Car parts and accessories",
+      "query": "vimar winter tyres 215-60/r 16",
+      "sku": "K062853",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "215/60R16",
+      "expected_offer": true,
+      "title": "Vimar winter tires 215/60 R16 NordTrack",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "tyre_size": "215/60 R16",
+        "brand_line": "NordTrack",
+        "article": "VI-444051"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H006",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 205-55/r 16",
+      "sku": "K074167",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "195/65R15",
+      "expected_offer": false,
+      "title": "Brakon winter tires 195/65 R15 Polar",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "195/65 R15",
+        "brand_line": "Polar",
+        "article": "BR-340425"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H007",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 215/60 R16",
+      "sku": "K057005",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "215/60R16",
+      "expected_offer": true,
+      "title": "Brakon winter tyres BR-806602",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "215/60 R16",
+        "brand_line": "IceGrip",
+        "article": "BR-806602"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H008",
+      "department": "Car parts and accessories",
+      "query": "stelo winter tyres 205-55/r 16",
+      "sku": "K075987",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "205/55R16",
+      "expected_offer": true,
+      "title": "Stelo winter tires",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "tyre_size": "205/55 R16",
+        "brand_line": "IceGrip",
+        "article": "ST-673071"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H009",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 225/45 R17",
+      "sku": "K066210",
+      "field": "tyre_size",
+      "requested": "225/45R17",
+      "known": "215/60R16",
+      "expected_offer": false,
+      "title": "Brakon winter tires",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "215/60 R16",
+        "brand_line": "NordTrack",
+        "article": "BR-904852"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H010",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 195/65 R15",
+      "sku": "K090067",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "195/65R15",
+      "expected_offer": true,
+      "title": "Brakon winter tires 195/65 R15",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "195/65 R15"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H011",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 235-55/r 18",
+      "sku": "K083951",
+      "field": "tyre_size",
+      "requested": "235/55R18",
+      "known": "225/45R17",
+      "expected_offer": false,
+      "title": "Brakon winter tires 225/45 R17 Polar",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "225/45 R17",
+        "brand_line": "Polar",
+        "article": "BR-968311"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H012",
+      "department": "Car parts and accessories",
+      "query": "stelo winter tyres 195-65/r 15",
+      "sku": "K088541",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "195/65R15",
+      "expected_offer": true,
+      "title": "Stelo winter tyres 195/65 R15 ST-602295",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "article": "ST-602295"
+      },
+      "source": "listing title"
+    },
+    {
+      "id": "H013",
+      "department": "Car parts and accessories",
+      "query": "stelo winter tyres 235/55 R18",
+      "sku": "K017771",
+      "field": "tyre_size",
+      "requested": "235/55R18",
+      "known": "225/45R17",
+      "expected_offer": false,
+      "title": "Stelo winter tires NordTrack ST-283116",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "tyre_size": "225/45 R17",
+        "brand_line": "NordTrack",
+        "article": "ST-283116"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H014",
+      "department": "Car parts and accessories",
+      "query": "garda winter tyres 215-60/r 16",
+      "sku": "K043720",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "205/55R16",
+      "expected_offer": false,
+      "title": "Garda winter tyres GA-498591",
+      "seller_attributes": {
+        "brand": "Garda",
+        "tyre_size": "205/55 R16",
+        "brand_line": "NordTrack",
+        "article": "GA-498591"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H015",
+      "department": "Car parts and accessories",
+      "query": "brakon winter tyres 205/55 R16",
+      "sku": "K090240",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "205/55R16",
+      "expected_offer": true,
+      "title": "Brakon winter tires Polar BR-576555",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "tyre_size": "205/55 R16",
+        "brand_line": "Polar",
+        "article": "BR-576555"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H016",
+      "department": "Car parts and accessories",
+      "query": "rotex winter tyres 215/60 R16",
+      "sku": "K002248",
+      "field": "tyre_size",
+      "requested": "215/60R16",
+      "known": "205/55R16",
+      "expected_offer": false,
+      "title": "Rotex winter tires 205/55 R16 Polar",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "tyre_size": "205/55 R16",
+        "brand_line": "Polar",
+        "article": "RO-680847"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H017",
+      "department": "Car parts and accessories",
+      "query": "oxel winter tyres 205-55/r 16",
+      "sku": "K024729",
+      "field": "tyre_size",
+      "requested": "205/55R16",
+      "known": "205/55R16",
+      "expected_offer": true,
+      "title": "Oxel winter tyres IceGrip",
+      "seller_attributes": {
+        "brand": "Oxel",
+        "tyre_size": "205/55 R16",
+        "brand_line": "IceGrip",
+        "article": "OX-814426"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H018",
+      "department": "Car parts and accessories",
+      "query": "stelo winter tyres 225/45 R17",
+      "sku": "K021108",
+      "field": "tyre_size",
+      "requested": "225/45R17",
+      "known": "225/45R17",
+      "expected_offer": true,
+      "title": "Stelo winter tyres",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "tyre_size": "225/45 R17"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H019",
+      "department": "Car parts and accessories",
+      "query": "garda winter tyres 195-65/r 15",
+      "sku": "K023076",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "235/55R18",
+      "expected_offer": false,
+      "title": "Garda winter tyres IceGrip GA-466012",
+      "seller_attributes": {
+        "brand": "Garda",
+        "tyre_size": "235/55 R18",
+        "brand_line": "IceGrip",
+        "article": "GA-466012"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H020",
+      "department": "Car parts and accessories",
+      "query": "rotex winter tyres 195/65 R15",
+      "sku": "K099890",
+      "field": "tyre_size",
+      "requested": "195/65R15",
+      "known": "235/55R18",
+      "expected_offer": false,
+      "title": "ROTEX WINTER TIRES POLAR !!!",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "tyre_size": "235/55 R18"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H021",
+      "department": "Apparel and shoes",
+      "query": "velo jacket size medium",
+      "sku": "K053164",
+      "field": "size",
+      "requested": "M",
+      "known": "M",
+      "expected_offer": true,
+      "title": "Velo jacket",
+      "seller_attributes": {
+        "brand": "Velo",
+        "color": "grey",
+        "size": "M"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H022",
+      "department": "Apparel and shoes",
+      "query": "ostra jacket size large",
+      "sku": "K036967",
+      "field": "size",
+      "requested": "L",
+      "known": "M",
+      "expected_offer": false,
+      "title": "Ostra jacket M wool",
+      "seller_attributes": {
+        "brand": "Ostra",
+        "size": "M"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H023",
+      "department": "Apparel and shoes",
+      "query": "norda jacket S",
+      "sku": "K001847",
+      "field": "size",
+      "requested": "S",
+      "known": "S",
+      "expected_offer": true,
+      "title": "Norda jacket blue",
+      "seller_attributes": {
+        "brand": "Norda",
+        "color": "blue",
+        "size": "S",
+        "material": "wool",
+        "article": "NO-572407"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H024",
+      "department": "Apparel and shoes",
+      "query": "arvin jacket XS",
+      "sku": "K060599",
+      "field": "size",
+      "requested": "XS",
+      "known": "XXL",
+      "expected_offer": false,
+      "title": "Arvin jacket green XXL leather",
+      "seller_attributes": {
+        "brand": "Arvin",
+        "color": "green",
+        "size": "XXL",
+        "material": "leather",
+        "article": "AR-133223"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H025",
+      "department": "Apparel and shoes",
+      "query": "arvin jacket size medium",
+      "sku": "K091416",
+      "field": "size",
+      "requested": "M",
+      "known": "M",
+      "expected_offer": true,
+      "title": "Arvin jacket M polyester",
+      "seller_attributes": {
+        "brand": "Arvin",
+        "color": "grey",
+        "size": "M",
+        "material": "polyester",
+        "article": "AR-164265"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H026",
+      "department": "Apparel and shoes",
+      "query": "miro jacket M",
+      "sku": "K096123",
+      "field": "size",
+      "requested": "M",
+      "known": "M",
+      "expected_offer": true,
+      "title": "Miro jacket",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "blue",
+        "size": "M"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H027",
+      "department": "Apparel and shoes",
+      "query": "ostra jacket size medium",
+      "sku": "K074001",
+      "field": "size",
+      "requested": "M",
+      "known": "M",
+      "expected_offer": true,
+      "title": "Ostra jacket green M OS-992346",
+      "seller_attributes": {
+        "brand": "Ostra",
+        "color": "green",
+        "size": "M",
+        "material": "leather",
+        "article": "OS-992346"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H028",
+      "department": "Apparel and shoes",
+      "query": "miro jacket XS",
+      "sku": "K060723",
+      "field": "size",
+      "requested": "XS",
+      "known": "XS",
+      "expected_offer": true,
+      "title": "Miro jacket grey XS polyester MI-483547",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "grey",
+        "size": "XS",
+        "material": "polyester",
+        "article": "MI-483547"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H029",
+      "department": "Apparel and shoes",
+      "query": "miro jacket size double extra large",
+      "sku": "K034774",
+      "field": "size",
+      "requested": "XXL",
+      "known": "XL",
+      "expected_offer": false,
+      "title": "Miro jacket",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "blue",
+        "size": "XL",
+        "material": "wool",
+        "article": "MI-689343"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H030",
+      "department": "Apparel and shoes",
+      "query": "arvin jacket M",
+      "sku": "K082642",
+      "field": "size",
+      "requested": "M",
+      "known": "S",
+      "expected_offer": false,
+      "title": "Arvin jacket linen polyester AR-489003",
+      "seller_attributes": {
+        "brand": "Arvin",
+        "color": "blue",
+        "size": "S",
+        "material": "cotton",
+        "article": "AR-489003"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H031",
+      "department": "Apparel and shoes",
+      "query": "kessa jacket size extra small",
+      "sku": "K054819",
+      "field": "size",
+      "requested": "XS",
+      "known": "XS",
+      "expected_offer": true,
+      "title": "Kessa jacket",
+      "seller_attributes": {
+        "brand": "Kessa",
+        "color": "navy",
+        "size": "XS",
+        "material": "denim",
+        "article": "KE-307766"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H032",
+      "department": "Apparel and shoes",
+      "query": "kessa jacket size extra large",
+      "sku": "K068008",
+      "field": "size",
+      "requested": "XL",
+      "known": "L",
+      "expected_offer": false,
+      "title": "Kessa jacket",
+      "seller_attributes": {
+        "brand": "Kessa",
+        "color": "black",
+        "size": "L",
+        "material": "polyester",
+        "article": "KE-943465"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H033",
+      "department": "Apparel and shoes",
+      "query": "miro jacket L",
+      "sku": "K000387",
+      "field": "size",
+      "requested": "L",
+      "known": "M",
+      "expected_offer": false,
+      "title": "Miro jacket black M MI-336718",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "black",
+        "size": "M",
+        "material": "leather",
+        "article": "MI-336718"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H034",
+      "department": "Apparel and shoes",
+      "query": "lumo jacket size large",
+      "sku": "K046775",
+      "field": "size",
+      "requested": "L",
+      "known": "M",
+      "expected_offer": false,
+      "title": "Lumo jacket LU-503407",
+      "seller_attributes": {
+        "brand": "Lumo",
+        "color": "blue",
+        "size": "M",
+        "material": "leather",
+        "article": "LU-503407"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H035",
+      "department": "Apparel and shoes",
+      "query": "miro jacket XXL",
+      "sku": "K096724",
+      "field": "size",
+      "requested": "XXL",
+      "known": "XXL",
+      "expected_offer": true,
+      "title": "Miro jacket XXL MI-110403",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "black",
+        "size": "XXL",
+        "material": "linen",
+        "article": "MI-110403"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H036",
+      "department": "Apparel and shoes",
+      "query": "ostra jacket L",
+      "sku": "K000126",
+      "field": "size",
+      "requested": "L",
+      "known": "M",
+      "expected_offer": false,
+      "title": "Ostra jacket",
+      "seller_attributes": {
+        "brand": "Ostra",
+        "color": "green",
+        "size": "M",
+        "material": "polyester",
+        "article": "OS-164351"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H037",
+      "department": "Apparel and shoes",
+      "query": "velo jacket size large",
+      "sku": "K099243",
+      "field": "size",
+      "requested": "L",
+      "known": "M",
+      "expected_offer": false,
+      "title": "Velo jacket VE-201851",
+      "seller_attributes": {
+        "brand": "Velo",
+        "color": "brown",
+        "size": "M",
+        "material": "wool",
+        "article": "VE-201851"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H038",
+      "department": "Apparel and shoes",
+      "query": "miro jacket size extra small",
+      "sku": "K013408",
+      "field": "size",
+      "requested": "XS",
+      "known": "XS",
+      "expected_offer": true,
+      "title": "Miro jacket cotton",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "red",
+        "size": "XS",
+        "material": "cotton",
+        "article": "MI-217684"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H039",
+      "department": "Apparel and shoes",
+      "query": "kessa jacket XL",
+      "sku": "K024679",
+      "field": "size",
+      "requested": "XL",
+      "known": "XL",
+      "expected_offer": true,
+      "title": "Kessa jacket beige green blue KE-465988",
+      "seller_attributes": {
+        "brand": "Kessa",
+        "color": "grey",
+        "size": "XL",
+        "material": "polyester",
+        "article": "KE-465988"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H040",
+      "department": "Apparel and shoes",
+      "query": "lumo jacket S",
+      "sku": "K093379",
+      "field": "size",
+      "requested": "S",
+      "known": "XS",
+      "expected_offer": false,
+      "title": "Lumo jacket XS LU-454357",
+      "seller_attributes": {
+        "brand": "Lumo",
+        "color": "navy",
+        "size": "XS",
+        "material": "leather",
+        "article": "LU-454357"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H041",
+      "department": "Apparel and shoes",
+      "query": "lumo boots EU 41",
+      "sku": "K060393",
+      "field": "shoe_size",
+      "requested": "41",
+      "known": "41",
+      "expected_offer": true,
+      "title": "Lumo boots leather",
+      "seller_attributes": {
+        "brand": "Lumo",
+        "color": "pink",
+        "shoe_size": "41",
+        "material": "leather",
+        "article": "LU-316323"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H042",
+      "department": "Apparel and shoes",
+      "query": "ostra boots EU 46",
+      "sku": "K039402",
+      "field": "shoe_size",
+      "requested": "46",
+      "known": "45",
+      "expected_offer": false,
+      "title": "Ostra boots OS-825004",
+      "seller_attributes": {
+        "brand": "Ostra",
+        "color": "pink",
+        "shoe_size": "45",
+        "material": "cotton",
+        "article": "OS-825004"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H043",
+      "department": "Apparel and shoes",
+      "query": "tarn boots 45",
+      "sku": "K006113",
+      "field": "shoe_size",
+      "requested": "45",
+      "known": "45",
+      "expected_offer": true,
+      "title": "Tarn boots navy 45 linen",
+      "seller_attributes": {
+        "brand": "Tarn",
+        "color": "navy",
+        "shoe_size": "45",
+        "material": "linen",
+        "article": "TA-587693"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H044",
+      "department": "Apparel and shoes",
+      "query": "kessa boots 36",
+      "sku": "K000080",
+      "field": "shoe_size",
+      "requested": "36",
+      "known": "46",
+      "expected_offer": false,
+      "title": "Kessa boots white",
+      "seller_attributes": {
+        "brand": "Kessa",
+        "color": "white",
+        "shoe_size": "46",
+        "material": "linen",
+        "article": "KE-272861"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H045",
+      "department": "Apparel and shoes",
+      "query": "ostra boots EU 39",
+      "sku": "K036074",
+      "field": "shoe_size",
+      "requested": "39",
+      "known": "39",
+      "expected_offer": true,
+      "title": "Ostra boots black 39 polyester",
+      "seller_attributes": {
+        "brand": "Ostra",
+        "color": "black",
+        "shoe_size": "39",
+        "material": "polyester",
+        "article": "OS-920142"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H046",
+      "department": "Apparel and shoes",
+      "query": "tarn boots EU 40",
+      "sku": "K033895",
+      "field": "shoe_size",
+      "requested": "40",
+      "known": "39",
+      "expected_offer": false,
+      "title": "Tarn boots TA-637890",
+      "seller_attributes": {
+        "brand": "Tarn",
+        "color": "blue",
+        "shoe_size": "39",
+        "article": "TA-637890"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H047",
+      "department": "Apparel and shoes",
+      "query": "velo boots 41",
+      "sku": "K074432",
+      "field": "shoe_size",
+      "requested": "41",
+      "known": "41",
+      "expected_offer": true,
+      "title": "Velo boots VE-769440",
+      "seller_attributes": {
+        "brand": "Velo",
+        "color": "green",
+        "shoe_size": "41",
+        "material": "linen",
+        "article": "VE-769440"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H048",
+      "department": "Apparel and shoes",
+      "query": "velo boots 36",
+      "sku": "K058136",
+      "field": "shoe_size",
+      "requested": "36",
+      "known": "46",
+      "expected_offer": false,
+      "title": "Velo boots navy",
+      "seller_attributes": {
+        "brand": "Velo",
+        "shoe_size": "46"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H049",
+      "department": "Apparel and shoes",
+      "query": "tarn boots EU 44",
+      "sku": "K037884",
+      "field": "shoe_size",
+      "requested": "44",
+      "known": "44",
+      "expected_offer": true,
+      "title": "Tarn boots leather",
+      "seller_attributes": {
+        "brand": "Tarn",
+        "color": "pink",
+        "shoe_size": "44",
+        "material": "leather",
+        "article": "TA-156725"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H050",
+      "department": "Apparel and shoes",
+      "query": "miro boots EU 46",
+      "sku": "K013976",
+      "field": "shoe_size",
+      "requested": "46",
+      "known": "45",
+      "expected_offer": false,
+      "title": "Miro boots MI-532708",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "blue",
+        "shoe_size": "45",
+        "material": "cotton",
+        "article": "MI-532708"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H051",
+      "department": "Apparel and shoes",
+      "query": "miro boots 45",
+      "sku": "K009850",
+      "field": "shoe_size",
+      "requested": "45",
+      "known": "45",
+      "expected_offer": true,
+      "title": "Miro boots red denim MI-980723",
+      "seller_attributes": {
+        "brand": "Miro",
+        "color": "red",
+        "shoe_size": "45",
+        "material": "denim",
+        "article": "MI-980723"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H052",
+      "department": "Apparel and shoes",
+      "query": "kessa boots 39",
+      "sku": "K038833",
+      "field": "shoe_size",
+      "requested": "39",
+      "known": "38",
+      "expected_offer": false,
+      "title": "Kessa boots grey 38 polyester KE-558217",
+      "seller_attributes": {
+        "brand": "Kessa",
+        "color": "grey",
+        "shoe_size": "38",
+        "material": "polyester",
+        "article": "KE-558217"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H053",
+      "department": "Apparel and shoes",
+      "query": "arvin boots EU 36",
+      "sku": "K042092",
+      "field": "shoe_size",
+      "requested": "36",
+      "known": "46",
+      "expected_offer": false,
+      "title": "Arvin boots AR-667797",
+      "seller_attributes": {
+        "brand": "Arvin",
+        "color": "blue",
+        "shoe_size": "46",
+        "material": "linen",
+        "article": "AR-667797"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H054",
+      "department": "Apparel and shoes",
+      "query": "arvin boots EU 41",
+      "sku": "K021038",
+      "field": "shoe_size",
+      "requested": "41",
+      "known": "41",
+      "expected_offer": true,
+      "title": "Arvin boots 41 AR-849651",
+      "seller_attributes": {
+        "brand": "Arvin",
+        "color": "red",
+        "shoe_size": "41",
+        "material": "polyester",
+        "article": "AR-849651"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H055",
+      "department": "Apparel and shoes",
+      "query": "velo boots 40",
+      "sku": "K072887",
+      "field": "shoe_size",
+      "requested": "40",
+      "known": "40",
+      "expected_offer": true,
+      "title": "Velo boots VE-893209",
+      "seller_attributes": {
+        "brand": "Velo",
+        "color": "black",
+        "shoe_size": "40",
+        "article": "VE-893209"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H056",
+      "department": "Apparel and shoes",
+      "query": "velo boots 37",
+      "sku": "K029788",
+      "field": "shoe_size",
+      "requested": "37",
+      "known": "36",
+      "expected_offer": false,
+      "title": "Velo boots black",
+      "seller_attributes": {
+        "brand": "Velo",
+        "color": "black",
+        "shoe_size": "36",
+        "material": "cotton",
+        "article": "VE-478420"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H057",
+      "department": "Apparel and shoes",
+      "query": "velo boots EU 43",
+      "sku": "K058893",
+      "field": "shoe_size",
+      "requested": "43",
+      "known": "43",
+      "expected_offer": true,
+      "title": "Velo boots 43 cotton",
+      "seller_attributes": {
+        "brand": "Velo",
+        "shoe_size": "43"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H058",
+      "department": "Apparel and shoes",
+      "query": "ostra boots 41",
+      "sku": "K024752",
+      "field": "shoe_size",
+      "requested": "41",
+      "known": "41",
+      "expected_offer": true,
+      "title": "Ostra boots leather",
+      "seller_attributes": {
+        "brand": "Ostra",
+        "color": "beige",
+        "shoe_size": "41",
+        "material": "leather",
+        "article": "OS-642776"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H059",
+      "department": "Apparel and shoes",
+      "query": "norda boots EU 42",
+      "sku": "K086680",
+      "field": "shoe_size",
+      "requested": "42",
+      "known": "41",
+      "expected_offer": false,
+      "title": "Norda boots grey polyester NO-215277",
+      "seller_attributes": {
+        "brand": "Norda",
+        "color": "grey",
+        "shoe_size": "41",
+        "material": "polyester",
+        "article": "NO-215277"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H060",
+      "department": "Apparel and shoes",
+      "query": "tarn boots 46",
+      "sku": "K042459",
+      "field": "shoe_size",
+      "requested": "46",
+      "known": "45",
+      "expected_offer": false,
+      "title": "Tarn boots red polyester",
+      "seller_attributes": {
+        "brand": "Tarn",
+        "color": "red",
+        "shoe_size": "45",
+        "material": "polyester",
+        "article": "TA-344091"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H061",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA838556",
+      "sku": "K097964",
+      "field": "article",
+      "requested": "GA838556",
+      "known": "GA838556",
+      "expected_offer": true,
+      "title": "Garda oil filter Terra 7",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Terra 7",
+        "article": "GA-838556"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H062",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA728372",
+      "sku": "K003000",
+      "field": "article",
+      "requested": "GA728372",
+      "known": "GA728371",
+      "expected_offer": false,
+      "title": "Garda oil filter Lima 5 GA-728371",
+      "seller_attributes": {
+        "brand": "Garda",
+        "article": "GA-728371"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H063",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA-395129",
+      "sku": "K001209",
+      "field": "article",
+      "requested": "GA395129",
+      "known": "GA395129",
+      "expected_offer": true,
+      "title": "Garda oil filter GA-395129",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Vento II",
+        "article": "GA-395129"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H064",
+      "department": "Car parts and accessories",
+      "query": "stelo oil filter ST-151734",
+      "sku": "K058417",
+      "field": "article",
+      "requested": "ST151734",
+      "known": "ST151733",
+      "expected_offer": false,
+      "title": "Stelo oil filter Solara 3 Vento II Lima 5 Astra-K Terra 7 ST-151733",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "compat": "Solara 3",
+        "article": "ST-151733"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H065",
+      "department": "Car parts and accessories",
+      "query": "vimar oil filter VI556717",
+      "sku": "K060279",
+      "field": "article",
+      "requested": "VI556717",
+      "known": "VI556717",
+      "expected_offer": true,
+      "title": "Vimar oil filter VI-556717",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "compat": "Terra 7",
+        "article": "VI-556717"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H066",
+      "department": "Car parts and accessories",
+      "query": "brakon oil filter BR775270",
+      "sku": "K056602",
+      "field": "article",
+      "requested": "BR775270",
+      "known": "BR775279",
+      "expected_offer": false,
+      "title": "Brakon oil filter",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "compat": "Terra 7",
+        "article": "BR-775279"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H067",
+      "department": "Car parts and accessories",
+      "query": "rotex oil filter RO-334476",
+      "sku": "K069183",
+      "field": "article",
+      "requested": "RO334476",
+      "known": "RO334476",
+      "expected_offer": true,
+      "title": "Rotex oil filter RO-334476",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "compat": "Terra 7",
+        "article": "RO-334476"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H068",
+      "department": "Car parts and accessories",
+      "query": "rotex oil filter RO-494723",
+      "sku": "K041308",
+      "field": "article",
+      "requested": "RO494723",
+      "known": "RO494722",
+      "expected_offer": false,
+      "title": "Rotex oil filter",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "compat": "Solara 3",
+        "article": "RO-494722"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H069",
+      "department": "Car parts and accessories",
+      "query": "vimar oil filter VI674425",
+      "sku": "K083198",
+      "field": "article",
+      "requested": "VI674425",
+      "known": "VI674425",
+      "expected_offer": true,
+      "title": "VIMAR OIL FILTER !!!",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "compat": "Astra-K",
+        "article": "VI-674425"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H070",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA610662",
+      "sku": "K069829",
+      "field": "article",
+      "requested": "GA610662",
+      "known": "GA610661",
+      "expected_offer": false,
+      "title": "Garda oil filter Vento II GA-610661",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Vento II",
+        "article": "GA-610661"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H071",
+      "department": "Car parts and accessories",
+      "query": "rotex oil filter RO-366344",
+      "sku": "K009710",
+      "field": "article",
+      "requested": "RO366344",
+      "known": "RO366344",
+      "expected_offer": true,
+      "title": "Rotex oil filter",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "article": "RO-366344"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H072",
+      "department": "Car parts and accessories",
+      "query": "oxel oil filter OX-417285",
+      "sku": "K016347",
+      "field": "article",
+      "requested": "OX417285",
+      "known": "OX417284",
+      "expected_offer": false,
+      "title": "Oxel oil filter Solara 3",
+      "seller_attributes": {
+        "brand": "Oxel",
+        "article": "OX-417284"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H073",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA492565",
+      "sku": "K071101",
+      "field": "article",
+      "requested": "GA492565",
+      "known": "GA492565",
+      "expected_offer": true,
+      "title": "Garda oil filter Vento II",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Vento II",
+        "article": "GA-492565"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H074",
+      "department": "Car parts and accessories",
+      "query": "oxel oil filter OX830853",
+      "sku": "K032528",
+      "field": "article",
+      "requested": "OX830853",
+      "known": "OX830852",
+      "expected_offer": false,
+      "title": "Oxel oil filter Solara 3",
+      "seller_attributes": {
+        "brand": "Oxel",
+        "compat": "Solara 3",
+        "article": "OX-830852"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H075",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA-649583",
+      "sku": "K060605",
+      "field": "article",
+      "requested": "GA649583",
+      "known": "GA649583",
+      "expected_offer": true,
+      "title": "Garda oil filter Lima 5 Kodar X Terra 7 Astra-K GA-649583",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Lima 5",
+        "article": "GA-649583"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H076",
+      "department": "Car parts and accessories",
+      "query": "stelo oil filter ST-213587",
+      "sku": "K041866",
+      "field": "article",
+      "requested": "ST213587",
+      "known": "ST213586",
+      "expected_offer": false,
+      "title": "Stelo oil filter Kodar X",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "article": "ST-213586"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H077",
+      "department": "Car parts and accessories",
+      "query": "rotex oil filter RO634102",
+      "sku": "K022262",
+      "field": "article",
+      "requested": "RO634102",
+      "known": "RO634102",
+      "expected_offer": true,
+      "title": "Rotex oil filter RO-634102",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "compat": "Solara 3",
+        "article": "RO-634102"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H078",
+      "department": "Car parts and accessories",
+      "query": "stelo oil filter ST683816",
+      "sku": "K084739",
+      "field": "article",
+      "requested": "ST683816",
+      "known": "ST683815",
+      "expected_offer": false,
+      "title": "Stelo oil filter Lima 5",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "compat": "Lima 5",
+        "article": "ST-683815"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H079",
+      "department": "Car parts and accessories",
+      "query": "garda oil filter GA-256108",
+      "sku": "K099464",
+      "field": "article",
+      "requested": "GA256108",
+      "known": "GA256108",
+      "expected_offer": true,
+      "title": "Garda oil filter Kodar X GA-256108",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Kodar X",
+        "article": "GA-256108"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H080",
+      "department": "Car parts and accessories",
+      "query": "vimar oil filter VI-627841",
+      "sku": "K047137",
+      "field": "article",
+      "requested": "VI627841",
+      "known": "VI627840",
+      "expected_offer": false,
+      "title": "Vimar oil filter Kodar X",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "compat": "Kodar X",
+        "article": "VI-627840"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H081",
+      "department": "Car parts and accessories",
+      "query": "brakon brake pads AstraK",
+      "sku": "K064899",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "ASTRAK",
+      "expected_offer": true,
+      "title": "Brakon brake pads Astra-K rear front BR-158187",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "compat": "Astra-K",
+        "axle": "rear",
+        "article": "BR-158187"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H082",
+      "department": "Car parts and accessories",
+      "query": "rotex brake pads KodarX",
+      "sku": "K063556",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "ASTRAK",
+      "expected_offer": false,
+      "title": "Rotex brake pads",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "compat": "Astra-K"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H083",
+      "department": "Car parts and accessories",
+      "query": "garda brake pads Astra-K",
+      "sku": "K037293",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "ASTRAK",
+      "expected_offer": true,
+      "title": "Garda brake pads",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Astra-K",
+        "axle": "front",
+        "article": "GA-512870"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H084",
+      "department": "Car parts and accessories",
+      "query": "garda brake pads Vento II",
+      "sku": "K067533",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "TERRA7",
+      "expected_offer": false,
+      "title": "Garda brake pads Terra 7 front GA-367548",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Terra 7",
+        "axle": "front",
+        "article": "GA-367548"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H085",
+      "department": "Car parts and accessories",
+      "query": "stelo brake pads VentoII",
+      "sku": "K081155",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "VENTOII",
+      "expected_offer": true,
+      "title": "Stelo brake pads Vento II",
+      "seller_attributes": {
+        "brand": "Stelo"
+      },
+      "source": "listing title"
+    },
+    {
+      "id": "H086",
+      "department": "Car parts and accessories",
+      "query": "stelo brake pads Kodar X",
+      "sku": "K092021",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "KODARX",
+      "expected_offer": true,
+      "title": "STELO BRAKE PADS !!!",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "compat": "Kodar X"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H087",
+      "department": "Car parts and accessories",
+      "query": "brakon brake pads VentoII",
+      "sku": "K012522",
+      "field": "compat",
+      "requested": "VENTOII",
+      "known": "TERRA7",
+      "expected_offer": false,
+      "title": "Brakon brake pads front",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "compat": "Terra 7"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H088",
+      "department": "Car parts and accessories",
+      "query": "brakon brake pads Solara 3",
+      "sku": "K004363",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "LIMA5",
+      "expected_offer": false,
+      "title": "Brakon brake pads front BR-435272",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "compat": "Lima 5",
+        "axle": "rear",
+        "article": "BR-435272"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H089",
+      "department": "Car parts and accessories",
+      "query": "oxel brake pads Terra7",
+      "sku": "K068500",
+      "field": "compat",
+      "requested": "TERRA7",
+      "known": "SOLARA3",
+      "expected_offer": false,
+      "title": "Oxel brake pads Solara 3",
+      "seller_attributes": {
+        "brand": "Oxel",
+        "compat": "Solara 3",
+        "axle": "front",
+        "article": "OX-855460"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H090",
+      "department": "Car parts and accessories",
+      "query": "rotex brake pads Astra-K",
+      "sku": "K020153",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "VENTOII",
+      "expected_offer": false,
+      "title": "Rotex brake pads Vento II rear",
+      "seller_attributes": {
+        "brand": "Rotex"
+      },
+      "source": "listing title"
+    },
+    {
+      "id": "H091",
+      "department": "Car parts and accessories",
+      "query": "vimar brake pads Solara3",
+      "sku": "K078014",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "SOLARA3",
+      "expected_offer": true,
+      "title": "Vimar brake pads Solara 3 rear VI-523223",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "compat": "Solara 3",
+        "axle": "rear",
+        "article": "VI-523223"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H092",
+      "department": "Car parts and accessories",
+      "query": "garda brake pads AstraK",
+      "sku": "K041986",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "VENTOII",
+      "expected_offer": false,
+      "title": "Garda brake pads Vento II GA-885743",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Vento II",
+        "axle": "rear",
+        "article": "GA-885743"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H093",
+      "department": "Car parts and accessories",
+      "query": "vimar brake pads Solara 3",
+      "sku": "K049452",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "LIMA5",
+      "expected_offer": false,
+      "title": "Vimar brake pads Lima 5",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "compat": "Lima 5"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H094",
+      "department": "Car parts and accessories",
+      "query": "rotex brake pads Kodar X",
+      "sku": "K095366",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "KODARX",
+      "expected_offer": true,
+      "title": "Rotex brake pads front RO-425920",
+      "seller_attributes": {
+        "brand": "Rotex",
+        "compat": "Kodar X",
+        "article": "RO-425920"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H095",
+      "department": "Car parts and accessories",
+      "query": "stelo brake pads AstraK",
+      "sku": "K067285",
+      "field": "compat",
+      "requested": "ASTRAK",
+      "known": "VENTOII",
+      "expected_offer": false,
+      "title": "Stelo brake pads front ST-139456",
+      "seller_attributes": {
+        "brand": "Stelo",
+        "compat": "Vento II",
+        "axle": "front",
+        "article": "ST-139456"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H096",
+      "department": "Car parts and accessories",
+      "query": "garda brake pads Solara 3",
+      "sku": "K051642",
+      "field": "compat",
+      "requested": "SOLARA3",
+      "known": "LIMA5",
+      "expected_offer": false,
+      "title": "Garda brake pads rear",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Lima 5",
+        "axle": "rear",
+        "article": "GA-575324"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H097",
+      "department": "Car parts and accessories",
+      "query": "vimar brake pads KodarX",
+      "sku": "K070508",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "KODARX",
+      "expected_offer": true,
+      "title": "Vimar brake pads Kodar X front VI-279919",
+      "seller_attributes": {
+        "brand": "Vimar",
+        "compat": "Kodar X",
+        "article": "VI-279919"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H098",
+      "department": "Car parts and accessories",
+      "query": "garda brake pads Lima 5",
+      "sku": "K056338",
+      "field": "compat",
+      "requested": "LIMA5",
+      "known": "LIMA5",
+      "expected_offer": true,
+      "title": "Garda brake pads",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Lima 5"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H099",
+      "department": "Car parts and accessories",
+      "query": "brakon brake pads KodarX",
+      "sku": "K035322",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "KODARX",
+      "expected_offer": true,
+      "title": "Brakon brake pads",
+      "seller_attributes": {
+        "brand": "Brakon",
+        "compat": "Kodar X",
+        "axle": "front",
+        "article": "BR-679192"
+      },
+      "source": "listing attribute"
+    },
+    {
+      "id": "H100",
+      "department": "Car parts and accessories",
+      "query": "garda brake pads Kodar X",
+      "sku": "K013627",
+      "field": "compat",
+      "requested": "KODARX",
+      "known": "KODARX",
+      "expected_offer": true,
+      "title": "Garda brake pads Kodar X GA-503567",
+      "seller_attributes": {
+        "brand": "Garda",
+        "compat": "Kodar X",
+        "axle": "rear",
+        "article": "GA-503567"
+      },
+      "source": "listing attribute"
+    }
+  ],
+  "replay": [
+    {
+      "date": "2026-08-16",
+      "sku": "K067771",
+      "query": "Arvin coat red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K022454",
+      "query": "Kessa jeans loose",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K098853",
+      "query": "kessa jacket xs",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K091200",
+      "query": "Tarn jeans slim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K040636",
+      "query": "velo jeans yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K086934",
+      "query": "Kessa sneaks 42",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K055626",
+      "query": "lumo tshirt purple lu-915401",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K074812",
+      "query": "jeans regular XXL black KE-498994",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K058381",
+      "query": "Stelo auto battery",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-16",
+      "sku": "K074812",
+      "query": "jeans regular XXL black KE-498994",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K070045",
+      "query": "kessa t-shirt navy",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K089607",
+      "query": "miro hoodie grey",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K020850",
+      "query": "Oxel wipers 550",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K035352",
+      "query": "Stelo wiper blades",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K027313",
+      "query": "arvin dress xxl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K070674",
+      "query": "Stelo winter tyres 215/60 R16",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K013089",
+      "query": "norda jeans yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K079900",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K001440",
+      "query": "brakon car battery 90",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K013316",
+      "query": "winter tires 205/55 R16",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K086983",
+      "query": "car mats kodar x beige",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K074610",
+      "query": "ostra dress wool",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K058965",
+      "query": "Oxel car battery",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K069325",
+      "query": "garda wipers 500",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K039699",
+      "query": "arvin jeans s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K076014",
+      "query": "Arvin jacket denim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K066056",
+      "query": "brake pads front lima 5 ga-249775",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K014532",
+      "query": "oxel car mats",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-17",
+      "sku": "K093347",
+      "query": "dress l grey denim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K055657",
+      "query": "ostra boots 38",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K028797",
+      "query": "velo trainers 43",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K028797",
+      "query": "velo trainers 43",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K002495",
+      "query": "garda winter tires 215/60 r16",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K046859",
+      "query": "party outfit polyester red with delivery",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K078040",
+      "query": "velo jeans",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K048853",
+      "query": "Miro tshirt",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K013089",
+      "query": "norda jeans yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K050543",
+      "query": "brakon floor mats green",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K050543",
+      "query": "brakon floor mats green",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K056542",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K053524",
+      "query": "norda jacket no-105502 pink",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K025167",
+      "query": "hoodie purple s no-632353",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K028774",
+      "query": "tarn boots ta-561273",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K008468",
+      "query": "Ostra dress",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K076319",
+      "query": "Kessa sneakers 37",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K002833",
+      "query": "norda  hoodie  beige  no-610664",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K081850",
+      "query": "arvin boots purple",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K060942",
+      "query": "dress leather grey",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K032544",
+      "query": "Tarn coat XL",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K036245",
+      "query": "norda jeans beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K088406",
+      "query": "brakon brake pads",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K056124",
+      "query": "Ostra dress OS-257671",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K062668",
+      "query": "t-shirt",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K092402",
+      "query": "Tarn  boots  brown",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K018909",
+      "query": "norda sneakers no-266127",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K046405",
+      "query": "Arvin dress XS",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K007640",
+      "query": "wiper blades",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-18",
+      "sku": "K036100",
+      "query": "Arvin coat red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K079900",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K060909",
+      "query": "Vimar car battery Lima 5",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K014406",
+      "query": "arvin boots 36 ar-668892",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K011929",
+      "query": "Garda wiper blades Vento II",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K056955",
+      "query": "tarn jeans s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K040636",
+      "query": "velo jeans yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K028527",
+      "query": "ostra t-shirt s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K036723",
+      "query": "arvin jeans slim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K036723",
+      "query": "arvin jeans slim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K068669",
+      "query": "brakon car battery 60 br-547672",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K098446",
+      "query": "Tarn coat TA-484739",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K014986",
+      "query": "kessa jacket xs",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K074812",
+      "query": "jeans regular XXL black KE-498994",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K071498",
+      "query": "Velo trainers",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K085600",
+      "query": "Ostra boots cotton",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K012978",
+      "query": "velo coat yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K079900",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K063954",
+      "query": "Miro jeans white",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K026777",
+      "query": "Tarn hoodie",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K053583",
+      "query": "brakon oil filter",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-19",
+      "sku": "K079900",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K023236",
+      "query": "vimar car battery vi-741214",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K091666",
+      "query": "Ostra dress OS-169570",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K088262",
+      "query": "kessa hoodie xs",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K095266",
+      "query": "dress linen m yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K090491",
+      "query": "jacket denim xs purple ar-633532 cheap",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K032351",
+      "query": "garda wipers kodar x",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K036686",
+      "query": "Garda car mats navy",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K098302",
+      "query": "stelo brake pads front",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K058500",
+      "query": "Miro hoodie L",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K006350",
+      "query": "Kessa boots yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K062668",
+      "query": "ostra t-shirt m os-624601 white",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K080408",
+      "query": "lumo coat white",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K039065",
+      "query": "Kessa jeans black",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K000167",
+      "query": "wiper blades 650 kodar x",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K028716",
+      "query": "wipers solara 3",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K033157",
+      "query": "miro jacket mi-780838",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K014259",
+      "query": "winter tires NordTrack 195/65 R15 ST-534319",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K075068",
+      "query": "velo tshirt s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K088290",
+      "query": "Norda coat NO-137469",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K044814",
+      "query": "oxel car mats red",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K092060",
+      "query": "coat pink",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-20",
+      "sku": "K055570",
+      "query": "ostra hoodie black os-526090",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K053583",
+      "query": "brakon oil filter",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K065509",
+      "query": "velo hoodie",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K076125",
+      "query": "Tarn dress pink TA-170841",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K024308",
+      "query": "Oxel winter tires 215/60 R16",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K068066",
+      "query": "Rotex winter tyres 235/55 R18",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K068471",
+      "query": "Rotex oil filter",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K057194",
+      "query": "winter tyres nordtrack 205/55 r16 vi-225954",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K010519",
+      "query": "brakon floor mats green",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K070389",
+      "query": "brake pads Solara 3 front RO-164795",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K055820",
+      "query": "lumo boots leather",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K028527",
+      "query": "Ostra tshirt S",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K030242",
+      "query": "Velo dress S",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K033455",
+      "query": "Norda jacket brown",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K043670",
+      "query": "winter tyres 225/45 r17",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K041399",
+      "query": "winter tires Polar",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K078871",
+      "query": "party outfit xl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K058573",
+      "query": "garda wipers 500",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K087274",
+      "query": "hoodie navy S",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K076014",
+      "query": "Arvin jacket denim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K041222",
+      "query": "lumo tshirt pink",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K036686",
+      "query": "garda car mats navy",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K043875",
+      "query": "tarn coat",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K060474",
+      "query": "Arvin t-shirt",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K075990",
+      "query": "Vimar winter tires NordTrack",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K059780",
+      "query": "car mats purple solara 3",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K039642",
+      "query": "Lumo boots yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K037259",
+      "query": "garda wipers kodar x",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K020762",
+      "query": "Arvin trainers 40 AR-172293",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K020762",
+      "query": "Arvin trainers 40 AR-172293",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-21",
+      "sku": "K016285",
+      "query": "Stelo brake pads",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K058138",
+      "query": "Norda boots cotton",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K067771",
+      "query": "Arvin coat red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K081980",
+      "query": "velo jeans",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K020762",
+      "query": "Arvin trainers 40 AR-172293",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K096404",
+      "query": "arvin hoodie xl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K029840",
+      "query": "Lumo coat XXL LU-247118",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K052951",
+      "query": "Lumo t-shirt pink",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K020452",
+      "query": "ostra sneakers beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K014949",
+      "query": "coat leather xl blue",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K041563",
+      "query": "dress green",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K012277",
+      "query": "Miro boots linen",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K062818",
+      "query": "ostra boots 36 linen",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K045065",
+      "query": "Lumo dress denim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K071804",
+      "query": "garda floor mats ga-996582 solara 3",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K053583",
+      "query": "Brakon oil filter",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K074826",
+      "query": "brake pads Astra-K",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K013316",
+      "query": "brakon winter tires",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K084557",
+      "query": "stelo car battery 70",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K081980",
+      "query": "velo jeans",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K042883",
+      "query": "coat XS",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K051472",
+      "query": "floor mats navy Astra-K",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K020143",
+      "query": "Vimar oil filter",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K006859",
+      "query": "vimar wipers lima 5",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K064247",
+      "query": "vimar brake pads terra 7",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K071567",
+      "query": "lumo coat white xs",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-22",
+      "sku": "K085367",
+      "query": "boots 37 red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K041399",
+      "query": "winter tires Polar",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K002326",
+      "query": "Kessa jeans loose",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K040131",
+      "query": "kessa boots ke-424077",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K092248",
+      "query": "velo coat yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K040131",
+      "query": "kessa boots ke-424077",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K068669",
+      "query": "brakon car battery 60 br-547672",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K082518",
+      "query": "Arvin trainers black",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K010391",
+      "query": "vimar brake pads",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K039736",
+      "query": "Lumo sneakers 46",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K061076",
+      "query": "jacket l purple",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K040023",
+      "query": "dress s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K089121",
+      "query": "Vimar brake pads rear",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K000432",
+      "query": "rotex car battery 55",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K065398",
+      "query": "arvin sneakers 41",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K074266",
+      "query": "Miro jeans slim",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K023136",
+      "query": "t-shirt M navy NO-775891 buy",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K035064",
+      "query": "norda coat xl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K088485",
+      "query": "Ostra sneakers blue",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K025742",
+      "query": "Arvin coat red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K039385",
+      "query": "jacket leather brown M",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K008305",
+      "query": "Ostra coat M",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K008305",
+      "query": "Ostra coat M",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K028134",
+      "query": "wipers 600 solara 3 cheap",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K065302",
+      "query": "norda dress xxl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K070092",
+      "query": "vimar oil filter vento ii",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K077433",
+      "query": "Velo dress S",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K034448",
+      "query": "car mats yellow Solara 3",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K097938",
+      "query": "ostra sneakers",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K046865",
+      "query": "lumo tshirt beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K056305",
+      "query": "velo hoodie ve-940499",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K056542",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-23",
+      "sku": "K015912",
+      "query": "stelo car mats",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K093889",
+      "query": "stelo wipers lima 5",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K008305",
+      "query": "ostra coat",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K075561",
+      "query": "Rotex floor mats Lima 5 RO-679381",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K063036",
+      "query": "jeans grey loose ve-565742",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K090896",
+      "query": "vimar winter tires 195/65 r15",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K004274",
+      "query": "trainers 40",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K007590",
+      "query": "ostra jacket s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K010712",
+      "query": "garda car battery solara 3 ga-767524",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K089851",
+      "query": "tarn sneakers yellow",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-24",
+      "sku": "K022455",
+      "query": "brakon brake pads astra-k br-784081",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K035091",
+      "query": "hoodie xl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K089363",
+      "query": "oxel floor mats black",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K014986",
+      "query": "kessa jacket xs",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K040131",
+      "query": "kessa boots ke-424077",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K091302",
+      "query": "kessa t shirt",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K060717",
+      "query": "stelo winter tyres",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-25",
+      "sku": "K008852",
+      "query": "brake pads rear vento ii",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K074812",
+      "query": "jeans regular XXL black KE-498994",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K050454",
+      "query": "miro trainers 37",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K097472",
+      "query": "Arvin t-shirt AR-194082",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K048639",
+      "query": "Brakon oil filter Terra 7",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K011040",
+      "query": "oxel winter tires 195/65 r15",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K029345",
+      "query": "BRAKON CAR MATS PINK ASTRA-K",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K091302",
+      "query": "Kessa tshirt",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K080268",
+      "query": "tarn trainers",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-26",
+      "sku": "K022084",
+      "query": "coat cotton XXL navy LU-176518",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K045193",
+      "query": "Norda trainers 42",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K075123",
+      "query": "floor mats red lima 5",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K088847",
+      "query": "norda coat",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K013622",
+      "query": "car battery solara 3 90",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K016381",
+      "query": "stelo car battery 70",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K043670",
+      "query": "winter tires 225/45 R17",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-27",
+      "sku": "K040131",
+      "query": "kessa boots ke-424077",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K086547",
+      "query": "jacket navy XL cheap",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K035197",
+      "query": "stelo oil filter solara 3",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K034099",
+      "query": "Lumo sneakers 36",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K087784",
+      "query": "t-shirt red L cheap",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K063596",
+      "query": "Kessa tshirt",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K073620",
+      "query": "Norda tshirt grey",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K071658",
+      "query": "Ostra boots beige",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K008702",
+      "query": "Garda car mats Terra 7 GA-476054",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K020785",
+      "query": "tshirt m red lu-556945 for a gift",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K065290",
+      "query": "hoodie s red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-28",
+      "sku": "K036952",
+      "query": "miro trainers 39",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K011021",
+      "query": "car mats Kodar X green",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K092161",
+      "query": "wiper blades 650 kodar x",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K008632",
+      "query": "winter tyres 215/60 r16 nordtrack",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K057017",
+      "query": "Oxel winter tyres",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K081980",
+      "query": "velo jeans s",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K024141",
+      "query": "arvin coat red m",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K056349",
+      "query": "arvin coat ar-492827",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K064382",
+      "query": "Arvin coat AR-962201",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K035989",
+      "query": "velo tshirt xxl",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K008985",
+      "query": "Kessa boots red",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K043470",
+      "query": "Arvin dress AR-631366",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K019342",
+      "query": "vimar wipers lima 5 600",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K064873",
+      "query": "lumo boots lu-409814 polyester",
+      "department": "Apparel and shoes"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K071804",
+      "query": "garda floor mats ga-996582",
+      "department": "Car parts and accessories"
+    },
+    {
+      "date": "2026-08-29",
+      "sku": "K079353",
+      "query": "winter coat long L",
+      "department": "Apparel and shoes"
+    }
+  ]
+}

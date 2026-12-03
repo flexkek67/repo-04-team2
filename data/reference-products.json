@@ -1,0 +1,90 @@
+[
+  {
+    "sku": "REF-001",
+    "title": "Hanes EcoSmart fleece hoodie",
+    "category": "Apparel and shoes",
+    "source": "Walmart",
+    "source_url": "https://www.walmart.com/ip/Hanes-Men-s-Big-Men-s-EcoSmart-Fleece-Pullover-Hoodie-up-to-5XL/2435260373",
+    "attributes": {"brand": "Hanes", "color": "Charcoal Heather", "size": "XL", "fabric": "Midweight fleece", "closure": "Pullover"}
+  },
+  {
+    "sku": "REF-002",
+    "title": "Goodfellow & Co. denim trucker jacket",
+    "category": "Apparel and shoes",
+    "source": "Target",
+    "source_url": "https://www.target.com/p/-/A-94824012",
+    "attributes": {"brand": "Goodfellow & Co.", "color": "Medium Wash", "size": "S", "material": "100% cotton denim", "fit": "Standard", "closure": "Button front"}
+  },
+  {
+    "sku": "REF-003",
+    "title": "Levi’s 505 regular-fit jeans",
+    "category": "Apparel and shoes",
+    "source": "Walmart",
+    "source_url": "https://www.walmart.com/ip/Levis-Men-s-505-Regular-Fit-Jeans/500792046",
+    "attributes": {"brand": "Levi’s", "model": "505", "fit": "Regular", "style": "Straight leg", "closure": "Zip fly"}
+  },
+  {
+    "sku": "REF-004",
+    "title": "Gildan G5000 Heavy Cotton T-shirt",
+    "category": "Apparel and shoes",
+    "source": "Walmart",
+    "source_url": "https://www.walmart.com/ip/451542409",
+    "attributes": {"brand": "Gildan", "model": "G5000", "color": "Black", "size": "US Small", "pack_count": "2"}
+  },
+  {
+    "sku": "REF-005",
+    "title": "All In Motion Aurora sneakers",
+    "category": "Apparel and shoes",
+    "source": "Target",
+    "source_url": "https://www.target.com/p/-/A-94870564",
+    "attributes": {"brand": "All In Motion", "model": "Aurora", "color": "Black", "us_shoe_size": "Women’s US 8", "upper_material": "Recycled polyester mesh"}
+  },
+  {
+    "sku": "REF-006",
+    "title": "Michelin CrossClimate2 all-season tyre",
+    "category": "Car parts and accessories",
+    "source": "Tire Rack",
+    "source_url": "https://www.tirerack.com/tires/tires.jsp?partnum=055HR6CC2&tireMake=Michelin&tireModel=CrossClimate2",
+    "attributes": {"brand": "Michelin", "model": "CrossClimate2", "tyre_size": "205/55 R16", "season": "All-season", "load_speed_rating": "91H"}
+  },
+  {
+    "sku": "REF-007",
+    "title": "Bridgestone Blizzak WS90 winter tyre",
+    "category": "Car parts and accessories",
+    "source": "Tire Rack",
+    "source_url": "https://www.tirerack.com/tires/tires.jsp?partnum=965HR5WS90OS&tireMake=Bridgestone&tireModel=Blizzak+WS90",
+    "attributes": {"brand": "Bridgestone", "model": "Blizzak WS90", "tyre_size": "195/65 R15", "season": "Winter", "load_speed_rating": "91H", "style": "Studless"}
+  },
+  {
+    "sku": "REF-008",
+    "title": "Bosch ICON beam wiper blade",
+    "category": "Car parts and accessories",
+    "source": "AutoZone",
+    "source_url": "https://www.autozone.com/p/bosch-icon-wiper-blade-26a/761549",
+    "attributes": {"brand": "Bosch", "model": "ICON", "article": "26A", "length_in": "26 in", "position": "Driver side", "blade_type": "Beam"}
+  },
+  {
+    "sku": "REF-009",
+    "title": "FRAM Extra Guard oil filter",
+    "category": "Car parts and accessories",
+    "source": "Walmart",
+    "source_url": "https://business.walmart.com/ip/FRAM-Extra-Guard-Oil-Filter-PH7317-10K-Miles-Replacement-Oil-Filter-Fits-Select-Vehicles/16817236?classType=VARIANT",
+    "attributes": {"brand": "FRAM", "model": "Extra Guard", "article": "PH7317", "filter_type": "Spin-on"}
+  },
+  {
+    "sku": "REF-010",
+    "title": "Duralast Gold ceramic brake pads",
+    "category": "Car parts and accessories",
+    "source": "AutoZone",
+    "source_url": "https://www.autozone.com/p/duralast-gold-disc-brake-pad-set-dg1212/906342",
+    "attributes": {"brand": "Duralast Gold", "article": "DG1212", "axle": "Rear", "material": "Ceramic", "pack_count": "4", "inner_pad_thickness": "14 mm"}
+  },
+  {
+    "sku": "REF-011",
+    "title": "Duralast Gold group 35 battery",
+    "category": "Car parts and accessories",
+    "source": "AutoZone",
+    "source_url": "https://www.autozone.com/p/duralast-gold-battery-35-dlg/115788",
+    "attributes": {"brand": "Duralast Gold", "article": "35-DLG", "battery_group": "35", "voltage": "12 V", "cold_cranking_amps": "640 A", "battery_technology": "Flooded"}
+  }
+]
