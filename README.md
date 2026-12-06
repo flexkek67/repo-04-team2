@@ -45,13 +45,13 @@ The search recognizes broad departments, product families and brand spellings. I
 
 Wide searches distribute the first page across product types. Select **Show first 20 matches** to access pagination. SKU and part number remain exact. When a query specifies a catalog size, unit, or supported attribute, the related results must still have matching evidence. Vehicle or device fit is confirmed only when the listing supports it.
 
-## Demo Day recording and live run
+## Check the prototype
 
-Use the same buttons, requests and prototype version for Demo Day and HW7. Every search runs against the catalog. The buttons populate the search box and submit the request.
+These queries exercise the normal search, size normalization, and recovery after an unsupported part number. The example buttons enter and submit each query.
 
-| Scenario | Input | What to show |
+| Scenario | Input | Expected behavior |
 | --- | --- | --- |
-| Typical | `arvin jacket black XL` | The search returns 4 listings with verified size XL. Point to the size chip and evidence source for K009723. The keyword approximation returns 6 results. |
+| Typical | `arvin jacket black XL` | The search returns 4 listings with verified size XL. K009723 displays an XL size chip and its evidence source. The keyword approximation returns 6 results. |
 | Hard | `stelo winter tyres 205/55/r 16` | The search recognizes `205/55 R16` and finds 34 listings. A direct API comparison returns zero matches for the keyword baseline. K017354 is verified from the title even though the structured tyre size is absent. Five conflicting listings are withheld. |
 | Failure | `kessa boots K E 424077` | K040131 exists, but search misses it because the part-number prefix is split. Open **View review queue** to show the event and reason. Close the queue and choose **Search with corrected number** to find K040131. |
 
@@ -65,7 +65,7 @@ Each request runs the baseline. For an eligible request, the extension looks up 
 
 ## Evaluation
 
-The [Demo Day evaluation](evaluation/defense-results.md) uses 100 distinct offers and a separate two-week replay of the synthetic session log. Both inputs were frozen before scoring Bazario 1.5.1. The [review sheet](evaluation/defense-review.csv) contains the original listing evidence for the 100 offers. The [measurement notes](evaluation/defense-notes.md) describe the review and the pilot limits.
+The [Demo Day evaluation](evaluation/defense-results.md) reports results and limits for 100 distinct offers and a separate two-week replay of the synthetic session log. Both inputs were frozen before scoring Bazario 1.5.1. The [frozen inputs](evaluation/defense-inputs.json) and [per-query results](evaluation/defense-results.json) include the evidence and outcomes. The reproduction command also generates a blank independent review sheet.
 
 To reproduce the Demo Day report in a separate directory, run:
 
