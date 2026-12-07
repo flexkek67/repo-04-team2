@@ -82,6 +82,10 @@ python3 -m evaluation.evaluate
 
 Run the search regression and business-requirement checks separately with `python3 -m unittest discover -s evaluation`. These verify buyer queries (half shoe sizes, wireless alternatives, known device fit, part-number recovery), catalog scope without mandatory seller attributes, zero wrong hard matches on the frozen benchmarks, preserved baseline ordering for compatible hits, the 40 ms parallel lookup budget, and graceful HTTP fallback when the local review queue is unavailable.
 
+### Business requirements verification
+
+Summary of local benchmark, session-log, and server stress checks against Case 04 and pilot architecture gates:
+
 | Business requirement / Gate | Target threshold | Local verification result | Status |
 | --- | --- | --- | --- |
 | Automated unit & business-gate tests (`unittest`) | 15 / 15 passing | **15 / 15 `OK`** | Pass |
