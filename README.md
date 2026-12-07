@@ -81,7 +81,19 @@ python3 -m evaluation.evaluate
 
 Run the search regression and business-requirement checks separately with `python3 -m unittest discover -s evaluation`. These verify buyer queries (half shoe sizes, wireless alternatives, known device fit, part-number recovery), catalog scope without mandatory seller attributes, zero wrong hard matches on the frozen benchmarks, preserved baseline ordering for compatible hits, the 40 ms parallel lookup budget, and graceful HTTP fallback when the local review queue is unavailable.
 
-[Results table](evaluation/results.md) · [Per-case output](evaluation/results.json) · [Review of flagged slots](evaluation/review.md)
+| Business requirement / Gate | Target threshold | Local verification result | Status |
+| --- | --- | --- | --- |
+| Automated unit & business-gate tests (`unittest`) | 15 / 15 passing | **15 / 15 `OK`** | Pass |
+| Hard-field safety (Demo Day & engineering controls) | **0 / 50 (0.0%)** wrong hard matches | **0 / 50 (0.0%)** in both sets; **0 / 1,597** Demo Day slots flagged | Pass |
+| Demo Day frozen compatible retrieval (top 20) | Above `14 / 50 (28.0%)` baseline | **39 / 50 (78.0%)** (+50.0 pp across 5 fields) | Pass |
+| Two-week purchase replay (`248` sessions) | No loss vs `122 / 248 (49.2%)` baseline | **127 / 248 (51.2%)** (+8 gained; 3 withheld conflicts/spam) | Pass |
+| Empty-result recovery (6-month log sample, `n = 11,084`) | Pilot **≥ 20%** relative drop; platform **< 6%** empty | **68.3% relative drop** (`7,575 / 11,084` recovered) | Pass |
+| Single-article failed query recovery (`n = 2,895`) | **≥ 25** verified matches per 100 queries | **41.3 per 100** (`1,196 / 2,895 = 41.3%`) | Pass |
+| Buyer support zero-result tickets (`n = 2,000`) | Diagnostic ticket recovery | **71.7% recovered** (`1,434 / 2,000`) | Pass |
+| In-process lookup & local HTTP stress latency | Lookup **≤ 40 ms** (`≤ +10 ms` p95); `81.6 req/s` at `3×` | Engine **`p95 = 3.6 ms`**; HTTP **`790.9 req/s`** (`p95 = 27.2 ms`) | Pass |
+| Case 04 budget & seller constraints | Build **≤ $50k**, OpEx **≤ $8k/mo**, 0 seller rules | Build **$38,000**, OpEx **$2,840/mo** (**$4,520/mo** at `3×`) | Pass |
+
+[Business verification report](evaluation/business-verification.md) · [Results table](evaluation/results.md) · [Per-case output](evaluation/results.json) · [Review of flagged slots](evaluation/review.md)
 
 The engineering holdout covers five fields in apparel and automotive. Each of 50 sampled offers has a compatible query and an incompatible control, giving 100 checks. The engineering threshold is **zero incompatible selected offers among the 50 controls**. We also report how many of the 50 compatible offers reached the top 20 and review flagged slots. The evaluation verifies the checksums of the frozen cases, catalog and synonym dictionary.
 
