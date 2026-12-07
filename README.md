@@ -13,6 +13,7 @@ The pilot design calls for a two-week, 50/50 visitor-level A/B test. Its targets
 Install Python 3.10 or later. From the unzipped repository folder, run:
 
 ```sh
+cd ~/Downloads/repo-04-team2-main
 python3 -m bazario.server
 ```
 
