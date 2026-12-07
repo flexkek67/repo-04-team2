@@ -79,7 +79,7 @@ The earlier engineering benchmark is retained for regression checks:
 python3 -m evaluation.evaluate
 ```
 
-Run the search regression tests separately with `python3 -m unittest discover -s evaluation`. These exercise buyer queries such as half shoe sizes, wireless alternatives, known device fit and part-number recovery.
+Run the search regression and business-requirement checks separately with `python3 -m unittest discover -s evaluation`. These verify buyer queries (half shoe sizes, wireless alternatives, known device fit, part-number recovery), catalog scope without mandatory seller attributes, zero wrong hard matches on the frozen benchmarks, preserved baseline ordering for compatible hits, the 40 ms parallel lookup budget, and graceful HTTP fallback when the local review queue is unavailable.
 
 [Results table](evaluation/results.md) · [Per-case output](evaluation/results.json) · [Review of flagged slots](evaluation/review.md)
 
