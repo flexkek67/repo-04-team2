@@ -6,7 +6,7 @@ Case 04 · Team 2 · Demo Day. Search the supplied Bazario catalog through one s
 
 Bazario’s Search & Discovery PM wants buyers to find a suitable item and complete a purchase. The prototype runs on six departments from the supplied snapshot. The proposed client pilot covers apparel and automotive searches, where buyers frequently reach an empty results page.
 
-The HW5 design calls for a two-week, 50/50 visitor-level A/B test. Its targets are a 20% relative reduction in empty searches, a positive purchase-conversion lift with a 95% confidence interval above zero, stable complaint volume and end-to-end p95 latency of at most 200 ms at peak load. The team estimated $38,000 to build the rules-based option and $2,840 per month to operate it. These are design targets and cost estimates. The repository measures offline retrieval quality.
+The pilot design calls for a two-week, 50/50 visitor-level A/B test. Its targets are a 20% relative reduction in empty searches, a positive purchase-conversion lift with a 95% confidence interval above zero, stable complaint volume and end-to-end p95 latency of at most 200 ms at peak load. Because the synthetic log reaches 222 ms server-side p95 during sale weeks (against the 140 ms case baseline), the proposed production route runs the pilot lookup in parallel under a 40 ms timeout and caps added p95 at 10 ms versus control. The team estimated $38,000 to build the rules-based option and $2,840 per month to operate it at peak load ($4,520 per month under a 3× traffic stress scenario with 6 index and 6 serving replicas). These are design targets and cost estimates. The repository measures offline retrieval quality.
 
 ## Run
 
@@ -61,7 +61,7 @@ Request text, evidence and counts work with the supplied catalog version. The re
 
 At startup, the catalog and synonym dictionary build a keyword index and a separate index keyed by verified specifications. The second index covers the entire 73,918-listing snapshot. It extracts catalog specifications from titles and seller attributes. The original apparel and automotive pilot covers 27,006 assigned listings. Conflicting title and attribute values are withheld when that specification is requested. The SKU lookup and exact article index cover every category. Unknown values are left blank.
 
-Each request runs the baseline. For an eligible request, the extension looks up the normalized fields, checks the remaining keywords, keeps compatible baseline matches in their original order, and adds verified candidates. The search also uses department and product-type associations across the full catalog. The API and offline evaluation retain the keyword baseline for comparison. The group rules use assigned departments and explicit product types in titles, including identifiable items listed under Other. Results show the evidence source, the catalog SKU and the subset displayed. Reviewable misses go to `var/review.sqlite3` for a local catalog or search-team review. This implements the rules-only option A in the team’s HW5 architecture.
+Each request runs the baseline. For an eligible request, the extension looks up the normalized fields, checks the remaining keywords, keeps compatible baseline matches in their original order, and adds verified candidates. The search also uses department and product-type associations across the full catalog. The API and offline evaluation retain the keyword baseline for comparison. The group rules use assigned departments and explicit product types in titles, including identifiable items listed under Other. Results show the evidence source, the catalog SKU and the subset displayed. Reviewable misses go to `var/review.sqlite3` for a local catalog or search-team review. This implements the rules-only option A in the team’s pilot architecture.
 
 ## Evaluation
 
@@ -85,7 +85,7 @@ Run the search regression tests separately with `python3 -m unittest discover -s
 
 The engineering holdout covers five fields in apparel and automotive. Each of 50 sampled offers has a compatible query and an incompatible control, giving 100 checks. The engineering threshold is **zero incompatible selected offers among the 50 controls**. We also report how many of the 50 compatible offers reached the top 20 and review flagged slots. The evaluation verifies the checksums of the frozen cases, catalog and synonym dictionary.
 
-The generator selects held-out offers by a fixed salted hash of field and SKU. It derives labels from the supplied titles and attributes without calling either engine. The published set is reused to check releases for regressions. Both engines index the same catalog. The HW5 release decision still requires an independent review of 100 offers, a live A/B test and a peak-load measurement.
+The generator selects held-out offers by a fixed salted hash of field and SKU. It derives labels from the supplied titles and attributes without calling either engine. The published set is reused to check releases for regressions. Both engines index the same catalog. The production release decision still requires an independent review of 100 offers, a live A/B test and a peak-load measurement.
 
 ## Known failures and fallbacks
 
