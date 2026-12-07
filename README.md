@@ -16,6 +16,13 @@ Install Python 3.10 or later. From the unzipped repository folder, run:
 cd ~/Downloads/repo-04-team2-main
 python3 -m bazario.server
 ```
+or
+
+```sh
+cd путь до папки bazario если она лежит не в downloads
+python3 -m bazario.server
+```
+
 
 Open **http://127.0.0.1:8000/** when the terminal prints the URL. On Windows, use `py -3 -m bazario.server` if the launcher is named `py`. The local index is built at startup. Stop the server with **Ctrl+C**. To use a different port, append `--port 8080`. The prototype runs offline with the Python standard library and includes its data and assets.
 
